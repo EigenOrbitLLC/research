@@ -228,7 +228,7 @@ def s_matters(fig, s):
     title(fig, "Why it matters", y=0.88, size=20)
     bullets(fig, ["The OEIS is where mathematicians look up\nand test number patterns",
                   "Longer, checked data lets people test\nformulas and catch mistakes",
-                  "More data on a classic open puzzle\n(Dudeney's no-three-in-line, 1917)",
+                  "More data on a classic open puzzle\n(Dudeney's no-three-in-line, 1900)",
                   "Our method: AI-written code, trusted only\nwhen independent checks agree"],
             s, start=0.4, step=1.1, y0=0.7, dy=0.15, size=14)
 

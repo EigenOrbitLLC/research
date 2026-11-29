@@ -239,7 +239,7 @@ def main():
     y = head(fig, y, "6. Why it matters")
     y = para(fig, y, "The OEIS is the reference mathematicians use to recognize number patterns and test conjectures; "
              "longer, checked data lets people test formulas for these counts and catch mistakes. The no-three-in-line "
-             "question goes back to Dudeney's 1917 puzzle and is still open for large grids; these counts are part of "
+             "question goes back to a puzzle Henry Dudeney posed in 1900 and is still open for large grids; these counts are part of "
              "its data. It is also a small, honest example of how we work: AI-written programs are trusted only when "
              "independent checks agree, and everything is public so anyone can check it again.", size=8.2)
     assert y > 0.012, f"page 1 overflow: {y}"

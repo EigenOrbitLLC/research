@@ -54,7 +54,8 @@ OEIS content is available under CC BY-SA 4.0.
 
 ## What was changed or left out
 - **Changed:** in the five `run*.sh` scripts, the `cd` line, which named a folder on our computer, now reads
-  `cd "$(dirname "$0")"`. In `runP.py` and `runP3.py`, the one-line descriptions no longer mention our setup.
+  `cd "$(dirname "$0")"`. In `runP.py` and `runP3.py`, the one-line descriptions no longer mention our setup, and the process
+  priority flags now apply only on Windows, so the scripts run anywhere.
 - **Left out:** the compiled Linux binaries (`nta`, `ntb`, `ntaf`, `ntbf`, `ntfix`, `tri`; build them from the sources),
   `__pycache__`, and four empty files (`lab3.err`, `runP.err`, `runP3.err`, `outT3.log`).
 - **Kept as is, though not used:** `outB_fix.log` also records two crashes of an early build, `ntbf`, which was
