@@ -1,0 +1,28 @@
+B n=15 k=4 labeled=0 fix(sorted)=56,56,6112,14700,14700,15596,15596 sum%8=0 reduced=8352
+B n=15 k=5 labeled=0 fix(sorted)=0,0,0,65128,65128,71650,71650 sum%8=4 reduced=34194
+B n=16 k=4 labeled=0 fix(sorted)=64,64,7680,7680,8052,20448,20448 sum%8=4 reduced=8054
+B n=16 k=5 labeled=0 fix(sorted)=0,0,0,0,0,100858,100858 sum%8=4 reduced=25214
+B n=17 k=4 labeled=0 fix(sorted)=72,72,10144,25024,25024,26344,26344 sum%8=0 reduced=14128
+B n=17 k=5 labeled=0 fix(sorted)=0,0,0,127620,127620,138814,138814 sum%8=4 reduced=66608
+B n=18 k=4 labeled=0 fix(sorted)=81,81,12393,12393,12949,33441,33441 sum%8=3 reduced=13097
+B n=18 k=5 labeled=0 fix(sorted)=0,0,0,0,0,187562,187562 sum%8=4 reduced=46890
+B n=19 k=4 labeled=0 fix(sorted)=90,90,15910,40014,40014,41874,41874 sum%8=2 reduced=22483
+B n=19 k=5 labeled=0 fix(sorted)=0,0,0,231070,231070,248964,248964 sum%8=4 reduced=120008
+B n=20 k=4 labeled=0 fix(sorted)=100,100,19000,19000,19790,51820,51820 sum%8=6 reduced=20203
+B n=20 k=5 labeled=0 fix(sorted)=0,0,0,0,0,325648,325648 sum%8=0 reduced=81412
+B n=21 k=4 labeled=0 fix(sorted)=110,110,23822,60900,60900,63430,63430 sum%8=6 reduced=34087
+B n=21 k=5 labeled=0 fix(sorted)=0,0,0,392488,392488,419956,419956 sum%8=0 reduced=203111
+B n=22 k=4 labeled=0 fix(sorted)=121,121,27951,27951,29007,76901,76901 sum%8=1 reduced=29869
+B n=22 k=5 labeled=0 fix(sorted)=0,0,0,0,0,535014,535014 sum%8=4 reduced=133753
+B n=-1 k=-1 labeled=0 fix(sorted)=0,0,0,0,0,0,0 sum%8=0 reduced=0
+B n=-1 k=-1 labeled=0 fix(sorted)=0,0,0,0,0,0,0 sum%8=0 reduced=0
+/usr/bin/bash: line 1: 23301 Segmentation fault      (core dumped) nice ./ntbf $n 4 1
+/usr/bin/bash: line 1: 23302 Segmentation fault      (core dumped) nice ./ntbf $n 5 1
+B n=15 k=6 labeled=0 fix(sorted)=0,0,203472,527464,527464,611396,611396 sum%8=0 reduced=310149
+B n=16 k=6 labeled=0 fix(sorted)=0,0,271940,271940,313388,928592,928592 sum%8=4 reduced=339306
+B n=17 k=6 labeled=0 fix(sorted)=0,0,442440,1204744,1204744,1371108,1371108 sum%8=0 reduced=699268
+B n=18 k=6 labeled=0 fix(sorted)=0,0,569468,569468,649276,1979344,1979344 sum%8=4 reduced=718362
+B n=19 k=6 labeled=0 fix(sorted)=0,0,881490,2492378,2492378,2794332,2794332 sum%8=6 reduced=1431863
+B n=20 k=6 labeled=0 fix(sorted)=0,0,1099062,1099062,1240966,3874758,3874758 sum%8=6 reduced=1398575
+B n=15 k=7 labeled=0 fix(sorted)=0,0,0,1633618,1633618,1944992,1944992 sum%8=4 reduced=894652
+B n=16 k=7 labeled=0 fix(sorted)=0,0,0,0,0,3194132,3194132 sum%8=0 reduced=798533
