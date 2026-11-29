@@ -36,7 +36,8 @@ triangles whose corners are points of the grid. Only square grids are covered, n
   growth estimates, but it doesn't bear on the 2n question. Related OEIS sequences count the maximal 2n-point
   solutions: [A000755](https://oeis.org/A000755), and up to symmetry [A000769](https://oeis.org/A000769).
 - **The existing data.** R. H. Hardin contributed tables of the raw totals in 2011, where every valid placement counts
-  and rotated or mirrored copies count separately. They are [A175383](https://oeis.org/A175383) (square grid, k = 4),
+  and rotated or mirrored copies count separately. For 3 dots on the triangle-shaped grid, N. J. A. Sloane later extended
+  the table to n = 500 (2016), and David Bevan gave an exact gcd formula for it (2012). The tables are [A175383](https://oeis.org/A175383) (square grid, k = 4),
   [A194190](https://oeis.org/A194190) (square, k = 5), A194191 and A194192 (square, k = 6 and 7), and
   [A194131](https://oeis.org/A194131)–[A194134](https://oeis.org/A194134) (triangle-shaped, k = 3–6). These tables go
   much further than the symmetry-reduced sequences, for example to n = 78 for k = 4 on the triangle-shaped grid.
@@ -78,6 +79,42 @@ The total is 120, and 120 / 8 = 15, which matches the 15 shapes drawn in the sum
 avoid a line. The fixed counts are 17 (doing nothing), 2 and 2 (the two turns), and 3, 3 and 3 (the three flips). That
 gives 30 / 6 = 5 = A234351(3).
 
+## 3b. Where gcd comes in
+
+Take two grid points whose coordinates differ by Δx and Δy. The grid points strictly between them, on the segment
+joining them, number exactly gcd(|Δx|, |Δy|) − 1. For example, (0, 0) and (6, 4) have gcd(6, 4) − 1 = 1 point between
+them, namely (3, 2). A collinear triple is just a pair of outer points with a third grid point between them. So:
+
+    collinear triples = Σ over all pairs of points of ( gcd(|Δx|, |Δy|) − 1 )
+    valid 3-point placements = C(N, 3) − collinear triples
+
+On the triangle-shaped grid the same rule holds in its natural coordinates. That makes the 3-dot raw total an exact
+arithmetic sum, with no search needed. David Bevan gave a closed formula of this kind for the triangle-shaped grid in
+2012 (OEIS [A194131](https://oeis.org/A194131)). Our `evidence/tri3lab.py` computes the same total independently from
+the pair sum above, and it agrees with the published table at every n up to 500. For 4 or more dots there's no such
+shortcut, so we know of no comparable formula, and the counts have to be computed by search.
+
+## 3c. Why the published sequences stopped at n = 14 and n = 17
+
+The OEIS entries don't say how they were computed. What the record shows:
+- All four triangle-shaped sequences stop at the same n = 17, and all four square ones at n = 14. Each family is a
+  column of one larger table ([A234350](https://oeis.org/A234350), [A235453](https://oeis.org/A235453)), so the cutoff
+  most likely came from computing each table row by row until its hardest column got too expensive.
+- Listing every placement grows very fast. At side 17, 3 dots means 585,276 choices, but 6 dots means about 16 billion.
+  On a 14 × 14 grid, 7 dots means about 2 trillion.
+
+So the stopping points look like the cost of the largest k, not a limit of the mathematics. This is our reading of the
+record, not something the authors wrote down.
+
+## 3d. Why ours stop where they do
+
+Every one of our sequences stops exactly where a published table of raw totals stops. The only exception is
+A235458 a(16), whose raw total we computed ourselves (8,146,873,268,480, two programs agreeing). For 3 dots, the
+published table ([A194131](https://oeis.org/A194131)) has R. H. Hardin's first 196 terms (2011), and N. J. A. Sloane
+extended it to n = 500 (2016). We stopped at 500 because that's where an independent check of our own gcd count ends.
+The method could go further: the symmetric counts for 3 dots are fast, and the gcd sum works for any n. But a term past
+500 would rest on one raw count instead of two, and we'd want a second independent method before publishing it.
+
 ## 4. The programs
 
 Each fixed count in the sums comes from two separately written programs that use different methods:
@@ -102,7 +139,26 @@ these hold:
 4. for k = 3 on the triangle-shaped grid, our raw totals equal Hardin's;
 5. for 7 dots at n = 16, programs A and B agree on the raw total, and both match Hardin's table at n = 15.
 
-## 5. How strong the checks are
+## 5. How sure we are, term by term
+
+Reproducing the published terms shows that our programs work. On its own, it doesn't prove the new terms. So here is
+exactly what stands behind each one:
+
+| Terms | Raw total | Symmetric counts | Extra |
+|---|---|---|---|
+| A234351 a(18..500), 483 terms | our gcd count = the published table, all 483 | three programs (P, T, Q) up to n = 300; two (P, Q) for 301–500 | brute force agrees for n ≤ 22 |
+| A235455 a(15..22), A235456 a(15..22), A235457 a(15..17), 19 terms | two of our programs = Hardin's table, all 19 | two programs | — |
+| A235458 a(15..16), 2 terms | two of our programs (n = 15 also = Hardin's) | two programs | — |
+| A235455 a(23..55), A235456 a(23..24), A235457 a(18..20), 38 terms | Hardin's table only | two programs | — |
+| A234352, A234353, A234354, 96 terms | Hardin's table only | two programs | — |
+
+That puts **504 of the 638 terms** on an independent recount of everything. The other **134** depend on the published
+raw tables being right. Those are strong, long-standing tables, but we didn't recompute them.
+
+The mathematics, Burnside's lemma, is classical, dating to the 1800s. What's new here is the computation: the
+symmetric counts, the combination and the checks.
+
+Further notes on the checks:
 
 - **Independent agreement is the main check.** Two programs built on different representations and algorithms would
   have to make the same mistake to agree on a wrong number.
@@ -113,7 +169,17 @@ these hold:
 - **A full re-run** (`python evidence/verify_all.py --full`) recomputes every logged Python count from scratch:
   1,221 checks, 0 failures ([`../evidence/verify_full_20261128.log`](../evidence/verify_full_20261128.log)).
 
-## 6. Limits
+## 6. Who can use this
+
+Honestly, a small audience:
+- people working on counting problems for lattice points and gcd sums, who can test formulas and growth estimates
+  against more data;
+- anyone writing similar programs, who can calibrate against known values;
+- teachers, since the 3 × 3 example (120 / 8 = 15) is a clean, hands-on illustration of Burnside's lemma.
+
+It's small, permanent reference data. It doesn't touch the open question of the largest no-three-in-line sets.
+
+## 6b. Limits
 
 - **Most raw totals are Hardin's.** Where we didn't recount them, the terms inherit his tables. A mistake there would
   carry through. Our checks only partly cover that case: an error would usually break exact divisibility, but not

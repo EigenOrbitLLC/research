@@ -1,4 +1,4 @@
-"""Builds a ~70 s captioned explainer video (1080x1080, 30 fps, no audio) for the OEIS no-three-in-line terms.
+"""Builds a ~88 s captioned explainer video (1080x1080, 30 fps, no audio) for the OEIS no-three-in-line terms.
 
 Story order: the puzzle on a square grid -> counting each shape once -> the 3 x 3 worked example -> the second kind of
 grid (triangle-shaped) -> why the sequences had stopped -> how we extended them -> results -> checks -> why it matters.
@@ -76,7 +76,7 @@ def bullets(fig, items, s, start=0.5, step=0.9, y0=0.7, dy=0.13, size=14):
 
 # ------------------------------------------------ scenes ------------------------------------------------
 def s_title(fig, s):
-    text(fig, 0.5, 0.62, "We counted something new", size=26, weight="bold", ha="center", alpha=ease(s / 0.8))
+    text(fig, 0.5, 0.62, "A small contribution\nto an old puzzle", size=25, weight="bold", ha="center", alpha=ease(s / 0.8))
     text(fig, 0.5, 0.47, f"{TOTAL} new terms for 8 sequences in the OEIS,\nthe On-Line Encyclopedia of Integer "
          "Sequences", size=15, color=INK2, ha="center", alpha=ease((s - 0.6) / 0.8))
     text(fig, 0.5, 0.2, "EigenOrbit Research", size=12, color=MUTED, ha="center", alpha=ease((s - 1.2) / 0.8))
@@ -160,13 +160,40 @@ def s_families(fig, s):
          size=14, ha="center", alpha=b)
 
 
-def s_why_hard(fig, s):
-    title(fig, "Why had they stopped at n = 14 and 17?", y=0.9, size=18)
-    bullets(fig, ["2011: R. H. Hardin published the raw totals,\nevery placement with all its copies, far beyond",
-                  "2013–14: the 'each shape once' versions were added,\nbut only up to n = 14 (square) and 17 (triangle)",
-                  "You can't just divide by 8 or 6: shapes that\nare symmetric themselves have fewer copies",
-                  f"The numbers are huge: {comb(N500, 3) / 1e12:.0f} trillion ways to pick\n3 points on a "
-                  "triangle-shaped grid of side 500"], s, start=0.4, step=1.5, y0=0.74, dy=0.165, size=14)
+def grid_axes7x5(fig):
+    ax = fig.add_axes([0.1, 0.3, 0.8, 0.5])
+    ax.set_xlim(-0.6, 6.6); ax.set_ylim(-0.6, 4.6); ax.set_aspect("equal"); ax.axis("off")
+    for x in range(7):
+        for y in range(5):
+            ax.plot(x, y, "o", color="white", markeredgecolor=MUTED, markersize=8, markeredgewidth=1.3)
+    return ax
+
+
+def s_gcd(fig, s):
+    title(fig, "Where gcd comes in", y=0.92, size=19)
+    ax = grid_axes7x5(fig)
+    if s < 4.3:
+        q, mids, label = (6, 4), [(3, 2)], "gcd(6, 4) − 1 = 1 grid point in between"
+    else:
+        q, mids, label = (6, 3), [(2, 1), (4, 2)], "gcd(6, 3) − 1 = 2 grid points in between"
+    ax.plot([0, q[0]], [0, q[1]], color=GRID, linewidth=3, zorder=0)
+    ax.plot(0, 0, "o", color=NEW, markersize=17); ax.plot(*q, "o", color=NEW, markersize=17)
+    a = ease(((s if s < 4.3 else s - 4.3) - 0.8) / 0.6)
+    for m in mids:
+        ax.plot(*m, "o", color=BAD, markersize=15, alpha=a)
+    text(fig, 0.5, 0.84, label, size=15, color=INK, ha="center", alpha=a)
+    b = ease((s - 1.6) / 0.6)
+    text(fig, 0.5, 0.2, "Each point in between makes a bad triple, so for 3 dots\nthe count is an exact gcd sum "
+         "(formula by David Bevan, 2012)", size=13, color=INK2, ha="center", alpha=b)
+
+
+def s_why_stopped(fig, s):
+    title(fig, "Why did they stop at 14 and 17?", y=0.9, size=19)
+    text(fig, 0.5, 0.82, "The entries don't say. Our best reading:", size=13, color=MUTED, ha="center")
+    bullets(fig, ["All four sequences in each family stop\nat the same n",
+                  "Listing every placement explodes:\n6 dots at side 17 is about 16 billion",
+                  "7 dots on a 14 × 14 grid is\nabout 2 trillion",
+                  "So the hardest case likely set the limit"], s, start=0.5, step=1.5, y0=0.7, dy=0.15, size=14)
 
 
 def s_how(fig, s):
@@ -176,7 +203,7 @@ def s_how(fig, s):
                                      edgecolor=NEW, linewidth=1.5, alpha=a))
     text(fig, 0.5, 0.735, "shapes  =  ( all placements  +  placements each turn or\nflip leaves unchanged )  ÷  "
          "number of symmetries", size=14, ha="center", alpha=a)
-    bullets(fig, ["All placements: Hardin's totals\n(some we recounted, one we computed new)",
+    bullets(fig, ["All placements: published tables (Hardin;\nSloane & Bevan for 3 dots), some recounted",
                   "Left unchanged: rare and quick to count.\nWe counted them with two separate programs",
                   "The division must come out exact.\nIt did, every time"], s, start=1.4, step=1.6, y0=0.52,
             dy=0.16, size=14)
@@ -212,8 +239,8 @@ def s_bars(fig, s):
 
 def s_checks(fig, s):
     title(fig, "How we know they're right", y=0.86, size=19)
-    checks = ["Two separately written programs agree on every count",
-              "Every division comes out exact, as the math requires",
+    checks = ["Two separate programs agree on every symmetric count",
+              "Every division comes out exact (a sanity check)",
               "Every value already in the OEIS is reproduced",
               "A brute-force recount matches, up to n = 22"]
     for i, c in enumerate(checks):
@@ -224,13 +251,35 @@ def s_checks(fig, s):
          alpha=ease((s - 3.6) / 0.6))
 
 
-def s_matters(fig, s):
-    title(fig, "Why it matters", y=0.88, size=20)
-    bullets(fig, ["The OEIS is where mathematicians look up\nand test number patterns",
-                  "Longer, checked data lets people test\nformulas and catch mistakes",
-                  "More data on a classic open puzzle\n(Dudeney's no-three-in-line, 1900)",
-                  "Our method: AI-written code, trusted only\nwhen independent checks agree"],
-            s, start=0.4, step=1.1, y0=0.7, dy=0.15, size=14)
+def s_why500(fig, s):
+    title(fig, "Why stop at n = 500?", y=0.88, size=19)
+    bullets(fig, ["The published 3-dot table stops at 500",
+                  "Our own gcd count agrees with it,\nall the way",
+                  "Going further would rest on one count,\nnot two, so we stopped"], s, start=0.4, step=1.3,
+            y0=0.68, dy=0.16, size=15)
+
+
+def s_sure(fig, s):
+    title(fig, "How sure are we?", y=0.9, size=20)
+    g = ease((s - 0.5) / 1.6)
+    for i, (n, label, col) in enumerate([(504, "independent recount of everything,\nraw totals included", NEW),
+                                         (134, "raw totals from published tables\n(Hardin), not recomputed", OLD)]):
+        y = 0.66 - i * 0.2
+        fig.patches.append(plt.Rectangle((0.08, y - 0.035), 0.5 * g * n / 504, 0.07, transform=fig.transFigure,
+                                         color=col))
+        text(fig, 0.1 + 0.5 * g * n / 504, y, f"  {round(n * g)} terms", size=15, weight="bold")
+        text(fig, 0.08, y - 0.08, label, size=12, color=INK2, va="top")
+    text(fig, 0.5, 0.16, "Reproducing the old terms shows the programs work;\nit doesn't prove the new ones on its own",
+         size=13, color=INK2, ha="center", alpha=ease((s - 3.4) / 0.6))
+
+
+def s_users(fig, s):
+    title(fig, "Who can use this, honestly", y=0.88, size=20)
+    bullets(fig, ["People testing formulas for\nlattice-point counts",
+                  "Anyone checking their own programs\nagainst known values",
+                  "Teachers: Burnside's lemma, hands-on"], s, start=0.4, step=1.1, y0=0.7, dy=0.15, size=14)
+    text(fig, 0.5, 0.17, "Small, permanent reference data.\nThe math is classical; the computation is new.", size=13,
+         color=INK2, ha="center", alpha=ease((s - 3.6) / 0.6))
 
 
 def s_end(fig, s):
@@ -239,14 +288,15 @@ def s_end(fig, s):
     text(fig, 0.5, 0.47, "github.com/EigenOrbitLLC/research", size=18, weight="bold", color=NEW, ha="center",
          alpha=ease((s - 0.5) / 0.7))
     text(fig, 0.5, 0.38, "python evidence/verify_all.py", size=13, color=INK2, ha="center", alpha=ease((s - 0.9) / 0.7))
-    text(fig, 0.5, 0.2, "Builds on R. H. Hardin's OEIS tables (2011) and Heinrich Ludwig's sequences (2013–14)",
+    text(fig, 0.5, 0.2, "Builds on OEIS work by R. H. Hardin, H. Ludwig, N. J. A. Sloane and D. Bevan",
          size=10.5, color=MUTED, ha="center", alpha=ease((s - 1.3) / 0.7))
     text(fig, 0.5, 0.15, "EigenOrbit Research  ·  AI-assisted, independently checked", size=11, color=MUTED,
          ha="center", alpha=ease((s - 1.3) / 0.7))
 
 
-SCENES = [(3.2, s_title), (7.0, s_puzzle), (4.4, s_symmetry), (8.0, s_square_example), (6.6, s_families),
-          (8.4, s_why_hard), (7.6, s_how), (5.6, s_bars), (5.4, s_checks), (6.6, s_matters), (4.8, s_end)]
+SCENES = [(3.0, s_title), (7.0, s_puzzle), (4.4, s_symmetry), (8.0, s_square_example), (6.4, s_families),
+          (8.6, s_gcd), (7.6, s_why_stopped), (7.6, s_how), (5.6, s_bars), (5.6, s_why500), (7.0, s_sure),
+          (5.4, s_checks), (6.4, s_users), (4.8, s_end)]
 
 
 def main():

@@ -219,13 +219,13 @@ def main():
     y = head(fig, min(y_text, y - 0.14), "4. Why the sequences had stopped at n = 14 and n = 17")
     N500 = 500 * 501 // 2
     y = para(fig, y, "The raw totals count every valid placement, rotated and mirrored copies included. "
-             "R. H. Hardin added those to the OEIS in 2011, and they go much further (for example to n = 78 for 4 dots "
-             "on the triangle-shaped grid). The 'each shape once' sequences were added in 2013–14 by Heinrich Ludwig, up "
-             "to n = 17 (triangle-shaped) and n = 14 (square), and nobody had extended them since. A raw total can't "
-             "simply be divided by 8 or 6: shapes that are themselves symmetric have fewer copies, so they must be "
-             "counted separately for every grid size. And the numbers are large: a triangle-shaped grid of side 500 has "
-             f"{N500:,} points and {comb(N500, 3):,} ways to choose 3; a 16 × 16 grid has {A194192_16:,} valid ways to "
-             "place 7 dots.", size=8.2)
+             "R. H. Hardin added those tables to the OEIS in 2011; for 3 dots, N. J. A. Sloane later extended his table to "
+             "n = 500 (2016), using David Bevan's exact gcd formula. The 'each shape once' sequences were added in "
+             "2013–14 by Heinrich Ludwig, up to n = 17 (triangle-shaped) and n = 14 (square). The entries don't say why "
+             "they stop there. All four in each family stop at the same n, which suggests the hardest case set the "
+             "limit: listing every placement of 6 dots at side 17 means about 16 billion, and 7 dots on 14 × 14 about "
+             "2 trillion. And a raw total can't simply be divided by 8 or 6: shapes that are themselves symmetric have "
+             "fewer copies, so they must be counted separately for every grid size.", size=8.2)
 
     y = head(fig, y, "5. How we extended them")
     y = para(fig, y, "Burnside's lemma, as in the 3 × 3 example: shapes = (raw total + the "
@@ -236,12 +236,12 @@ def main():
              "quick to count. Two separately written programs counted every one and had to agree, and every division "
              "had to come out exact. That took the 3-dot triangle-shaped sequence from n = 17 to n = 500.", size=8.2)
 
-    y = head(fig, y, "6. Why it matters")
-    y = para(fig, y, "The OEIS is the reference mathematicians use to recognize number patterns and test conjectures; "
-             "longer, checked data lets people test formulas for these counts and catch mistakes. The no-three-in-line "
-             "question goes back to a puzzle Henry Dudeney posed in 1900 and is still open for large grids; these counts are part of "
-             "its data. It is also a small, honest example of how we work: AI-written programs are trusted only when "
-             "independent checks agree, and everything is public so anyone can check it again.", size=8.2)
+    y = head(fig, y, "6. Who can use this, honestly")
+    y = para(fig, y, "A small audience: people working on lattice-point counting and gcd sums, who can test formulas "
+             "against more data; anyone writing similar programs, who can check against known values; and teachers, "
+             "since the 3 × 3 example is a clean, hands-on illustration of Burnside's lemma. The mathematics is "
+             "classical; what's new is the computation and its checks. It does not touch the open question of the "
+             "largest no-three-in-line sets.", size=8.2)
     assert y > 0.012, f"page 1 overflow: {y}"
     page1 = fig
 
@@ -291,21 +291,23 @@ def main():
             cell.get_text().set_fontweight("bold")
 
     y = head(fig, 0.505, "How every term was checked")
-    y = para(fig, y, "Checks that could have failed, and passed for every term: (1) two separately written programs "
-             "agree on every 'left unchanged' count; (2) every Burnside sum divides exactly by 8 or 6; (3) every term "
-             "already in the OEIS is reproduced; (4) a brute-force script that lists every placement directly recounts "
-             "A234351 up to n = 22; (5) for 7 dots at n = 16, two programs agree on the raw total and both match "
-             "Hardin's table at n = 15. The terms are not yet reviewed by the OEIS editors and are not formalized in "
-             "Lean.")
+    y = para(fig, y, "Reproducing the published terms shows our programs work; on its own it doesn't prove the new "
+             "terms. So: 504 of the 638 terms rest on our own independent recount of everything, raw totals included "
+             "(A234351 via the gcd count; 21 square-grid terms via two programs). The other 134 depend on Hardin's "
+             "published raw tables, which we didn't recompute. For every term, two separately written programs agree "
+             "on the symmetric counts, every sum divides exactly by 8 or 6 (a sanity check), every published term is "
+             "reproduced, and a brute-force script recounts A234351 up to n = 22. Term-by-term table: docs/METHOD.md. "
+             "Not yet reviewed by the OEIS editors; not formalized in Lean.")
     y = head(fig, y, "Check it yourself")
     y = para(fig, y, "Everything is at github.com/EigenOrbitLLC/research: every C and Python program, run script, log "
              "and input file (folder evidence/, whose README maps each term to the programs and logs it came from). "
              "One command, python evidence/verify_all.py, re-derives all 638 terms from the logs, re-runs the counting "
              "programs on a sample and brute-forces A234351, in about a minute; with --full it re-runs every count.")
     y = head(fig, y, "Credit")
-    y = para(fig, y, "The raw totals for most terms are R. H. Hardin's OEIS tables (A175383, A194190, A194131–A194134, "
-             "2011). The sequences themselves were created by Heinrich Ludwig (2013–14). Our part is the symmetry counts, "
-             "the raw totals we recounted, the combination and the checks.")
+    y = para(fig, y, "Raw totals: R. H. Hardin's OEIS tables (A175383, A194190, A194131–A194134, 2011); the 3-dot table "
+             "extended to n = 500 by N. J. A. Sloane (2016), with an exact gcd formula by David Bevan (2012). The "
+             "sequences were created by Heinrich Ludwig (2013–14). Our part: the symmetric counts, the raw totals we "
+             "recounted, the combination and the checks.")
     y = head(fig, y, "Versions")
     v2 = ("Version 2, 29 Nov 2026: +1 term, A235458 a(16) = 1,018,359,957,093, from our own raw total for 7 dots "
           "(two programs agree). Added every program, log and input file with the one-command verifier; fixed the "

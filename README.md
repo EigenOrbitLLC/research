@@ -22,8 +22,12 @@ triangle-shaped grid.
 | [A234353](https://oeis.org/A234353) | triangle-shaped | 5 | n ≤ 17 | 25 | a(42) = 780,687,849,326 |
 | [A234354](https://oeis.org/A234354) | triangle-shaped | 6 | n ≤ 17 | 10 | a(27) = 521,042,503,252 |
 
-**How we know they're right.** Every term comes from Burnside's lemma, and each count that goes into it was produced by
-two separately written programs that had to agree. On top of that:
+**How sure are we?** Burnside's lemma is classical mathematics. What we added is the computation:
+- **504 of the 638 terms** rest on an independent recount of everything, including the raw totals;
+- **134** depend on the published raw-total tables, which we didn't recompute.
+
+[`docs/METHOD.md`](docs/METHOD.md) has the term-by-term table. Every term's symmetric counts were produced by two
+separately written programs that had to agree. On top of that:
 - every sum divides exactly, as the lemma requires;
 - every term already in the OEIS is reproduced;
 - a brute-force script, which lists every placement directly, recounts A234351 up to n = 22;
@@ -37,7 +41,7 @@ two separately written programs that had to agree. On top of that:
 - [`docs/METHOD.md`](docs/METHOD.md): the full write-up, covering the problem, Burnside's lemma, the programs, the
   checks, the history and references.
 - [`paper/oeis_no_three_in_line.pdf`](paper/oeis_no_three_in_line.pdf): a two-page summary with figures.
-  [`paper/oeis_explainer.mp4`](paper/oeis_explainer.mp4) is a 68-second explainer video. Both are generated from the
+  [`paper/oeis_explainer.mp4`](paper/oeis_explainer.mp4) is a 90-second explainer video. Both are generated from the
   data by the scripts in `paper/`.
 - [`oeis/`](oeis/): the eight b-files, in the OEIS's format.
 - [`evidence/`](evidence/): every program, run script, log and input file behind the terms.
@@ -45,7 +49,9 @@ two separately written programs that had to agree. On top of that:
 
 ## Credit and status
 - Most of the raw totals (every placement, with rotated and mirrored copies counted separately) come from
-  R. H. Hardin's OEIS tables (2011). The eight sequences were created by Heinrich Ludwig (2013–14).
+  R. H. Hardin's OEIS tables (2011). For 3 dots on the triangle-shaped grid, the table was extended to n = 500 by
+  N. J. A. Sloane (2016), using an exact gcd formula by David Bevan (2012). The eight sequences were created by
+  Heinrich Ludwig (2013–14).
 - Our part is the symmetry counts, the raw totals we recounted ourselves, the combination and the checks.
 - The terms have not yet been reviewed by the OEIS editors, and they have not been formally verified (for example,
   in Lean).
