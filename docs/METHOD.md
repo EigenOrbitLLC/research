@@ -28,9 +28,10 @@ triangles whose corners are points of the grid. Only square grids are covered, n
 - **Where the question comes from.** Henry Dudeney first posed the no-three-in-line problem in 1900, as a puzzle in
   *The Weekly Dispatch*: place 16 pawns on a chessboard with no three in a line. He returned to it in a later book
   version (1917).
-- **The classical question is the maximum.** At most 2n points fit on an n × n grid. By 2026, arrangements with 2n
-  points were known for every n up to 70. Guy and Kelly (1968) conjectured that for large n the true maximum falls
-  well below 2n. That remains open.
+- **The classical question is the maximum.** At most 2n points fit on an n × n grid. As of October 2026, MathWorld
+  lists arrangements with 2n points for every n up to 78 except 75 and 77. Guy and Kelly (1968) conjectured that for
+  large n the true maximum falls below 2n; in its corrected form, the conjecture puts it near (π/√3)n ≈ 1.81n. Known
+  constructions guarantee about 1.5n. The question remains open.
 - **Counting is a different question.** Instead of the largest arrangement, these sequences count all small
   arrangements of a fixed size k, up to symmetry. That's enumerative reference data. It helps people test formulas and
   growth estimates, but it doesn't bear on the 2n question. Related OEIS sequences count the maximal 2n-point
@@ -114,6 +115,12 @@ published table ([A194131](https://oeis.org/A194131)) has R. H. Hardin's first 1
 extended it to n = 500 (2016). We stopped at 500 because that's where an independent check of our own gcd count ends.
 The method could go further: the symmetric counts for 3 dots are fast, and the gcd sum works for any n. But a term past
 500 would rest on one raw count instead of two, and we'd want a second independent method before publishing it.
+
+To be plain about the effort involved: 483 of our 638 terms are this 3-dot case. Once the published raw totals are
+known, the remaining symmetric counts are small and fast, so anyone with that table and Burnside's lemma could have
+computed these terms. Our contribution there is doing it, checking the raw totals independently, and publishing. The
+other 155 terms (4 to 7 dots) needed a real search for their symmetric counts. Anyone can extend A234351 past 500 the
+same way; ideally they'd add a second independent raw count, as we did up to 500.
 
 ## 4. The programs
 
@@ -204,4 +211,6 @@ It's small, permanent reference data. It doesn't touch the open question of the 
 - OEIS sequences A234351–A234354, A235455–A235458 (H. Ludwig, 2013–14); A175383, A194131–A194134, A194190–A194192
   (raw totals; tables by R. H. Hardin, 2011); A000755 and A000769 (maximal solutions). The On-Line Encyclopedia of
   Integer Sequences, https://oeis.org.
-- "No-three-in-line problem", Wikipedia, read 29 November 2026, for the history and the 2026 state of the 2n question.
+- "No-three-in-line problem", Wikipedia, read 29 November 2026, for the history.
+- E. W. Weisstein, "No-Three-in-a-Line Problem", MathWorld, read 30 November 2026, for the state of the 2n question
+  as of October 2026.

@@ -2,6 +2,9 @@
 
 EigenOrbit Research · November 2026 · AI-assisted, independently checked
 
+**Why we did this.** We set aside some of our compute for open mathematics. Our founder pointed AI agents at
+well-defined gaps in the OEIS, and we publish only what independent programs confirm. This is the first result.
+
 **The problem.** Put k dots on the points of an n × n square grid so that no three dots lie on one straight line, in
 any direction. Count the different placements, treating rotations and mirror images as the same. Asking the same
 question on a triangle-shaped grid (points in rows of 1, 2, …, n) gives a second family. The OEIS records these counts
@@ -10,6 +13,11 @@ as A235455–A235458 (square grid, 4 to 7 dots) and A234351–A234354 (triangle-
 **What's new.** When those eight sequences were added to the OEIS in 2013–14, they were computed up to n = 14 (square)
 and n = 17 (triangle-shaped). This repository extends them by **638 terms**, as far as n = 500 for 3 dots on the
 triangle-shaped grid.
+
+Most of these, **483 terms**, are the easy case: 3 dots on the triangle-shaped grid. There, the full count of
+placements was already published up to n = 500, so we added the symmetry step and checked the published count with
+our own. The other **155 terms** (4 to 7 dots) have no known formula, so their symmetric counts needed a computer
+search.
 
 | Sequence | Grid | Dots | In the OEIS | New terms | Largest new term |
 |---|---|---|---|---|---|
@@ -41,7 +49,7 @@ separately written programs that had to agree. On top of that:
 - [`docs/METHOD.md`](docs/METHOD.md): the full write-up, covering the problem, Burnside's lemma, the programs, the
   checks, the history and references.
 - [`paper/oeis_no_three_in_line.pdf`](paper/oeis_no_three_in_line.pdf): a two-page summary with figures.
-  [`paper/oeis_explainer.mp4`](paper/oeis_explainer.mp4) is a 90-second explainer video. Both are generated from the
+  [`paper/oeis_explainer.mp4`](paper/oeis_explainer.mp4) is a short explainer video (1 min 45 s). Both are generated from the
   data by the scripts in `paper/`.
 - [`oeis/`](oeis/): the eight b-files, in the OEIS's format.
 - [`evidence/`](evidence/): every program, run script, log and input file behind the terms.
@@ -56,7 +64,9 @@ separately written programs that had to agree. On top of that:
 - The terms have not yet been reviewed by the OEIS editors, and they have not been formally verified (for example,
   in Lean).
 - This is reference data related to the no-three-in-line problem, which Henry Dudeney first posed in 1900. It does
-  not solve that problem.
+  not solve that problem. The big open question there is how many dots fit on a large n × n grid with no three in a
+  line. It's never more than 2n, and 2n has been reached on grids as big as 78 × 78. Since Guy and Kelly (1968), the
+  conjecture is that very large grids fall short of 2n, at about 1.8n. That question is still open.
 
 ## Versions
 - **Version 1 (27 Nov 2026):** 637 new terms.
@@ -65,6 +75,11 @@ separately written programs that had to agree. On top of that:
   - all programs, logs and inputs published, with a one-command verifier;
   - a full re-run of every logged count passed;
   - the full write-up, the two-page summary and the video.
+- **Version 3 (30 Nov 2026):** the same 638 terms, with the story told more plainly:
+  - why we did this;
+  - which 483 terms were the easy part, where the full count was already published;
+  - the big open question, which this work doesn't solve;
+  - the same three points added to the video.
 
 ## License
 Code is MIT-licensed (see [`LICENSE`](LICENSE)). Data and documents are under

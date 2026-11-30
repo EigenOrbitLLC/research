@@ -1,7 +1,9 @@
-"""Builds a ~88 s captioned explainer video (1080x1080, 30 fps, no audio) for the OEIS no-three-in-line terms.
+"""Builds a ~105 s captioned explainer video (1080x1080, 30 fps, no audio) for the OEIS no-three-in-line terms.
 
-Story order: the puzzle on a square grid -> counting each shape once -> the 3 x 3 worked example -> the second kind of
-grid (triangle-shaped) -> why the sequences had stopped -> how we extended them -> results -> checks -> why it matters.
+Story order: why we did this -> the puzzle on a square grid -> counting each shape once -> the 3 x 3 worked example ->
+the second kind of grid (triangle-shaped) -> where gcd comes in -> why the sequences had stopped -> how we extended them
+-> results -> why 500, and which terms were the easy part -> how sure we are -> checks -> who can use it -> the big open
+question, which this doesn't solve.
 Run:  python paper/make_video.py      (needs matplotlib and ffmpeg on PATH)
 All numbers come from the b-files and from the computations in make_onepager.py.
 """
@@ -80,6 +82,14 @@ def s_title(fig, s):
     text(fig, 0.5, 0.47, f"{TOTAL} new terms for 8 sequences in the OEIS,\nthe On-Line Encyclopedia of Integer "
          "Sequences", size=15, color=INK2, ha="center", alpha=ease((s - 0.6) / 0.8))
     text(fig, 0.5, 0.2, "EigenOrbit Research", size=12, color=MUTED, ha="center", alpha=ease((s - 1.2) / 0.8))
+
+
+def s_why(fig, s):
+    title(fig, "Why we did this", y=0.86, size=20)
+    bullets(fig, ["We set aside some of our compute\nfor open mathematics.",
+                  "Our founder pointed AI agents at\nwell-defined gaps in the OEIS.",
+                  "We publish only what independent\nprograms confirm."], s, start=0.4, step=1.4, y0=0.68, dy=0.17,
+            size=15)
 
 
 VALID = op.SQ_EXAMPLE
@@ -252,11 +262,13 @@ def s_checks(fig, s):
 
 
 def s_why500(fig, s):
+    n3 = len(NEWT["A234351"])
     title(fig, "Why stop at n = 500?", y=0.88, size=19)
-    bullets(fig, ["The published 3-dot table stops at 500",
-                  "Our own gcd count agrees with it,\nall the way",
-                  "Going further would rest on one count,\nnot two, so we stopped"], s, start=0.4, step=1.3,
-            y0=0.68, dy=0.16, size=15)
+    bullets(fig, ["For 3 dots, the full count was already\npublished to n = 500 (Sloane, 2016)",
+                  "We added the symmetry step, and our\nown gcd count agrees with theirs",
+                  f"That's {n3} of our {TOTAL} terms: the easy\npart. The other {TOTAL - n3} needed search.",
+                  "Past 500 we'd have one count, not two.\nAnyone can push it further now."], s, start=0.4,
+            step=1.5, y0=0.7, dy=0.15, size=14)
 
 
 def s_sure(fig, s):
@@ -282,6 +294,16 @@ def s_users(fig, s):
          color=INK2, ha="center", alpha=ease((s - 3.6) / 0.6))
 
 
+def s_open(fig, s):
+    title(fig, "The big open question, honestly", y=0.88, size=19)
+    bullets(fig, ["How many dots fit on a huge n × n grid\nwith no three in a line? (Dudeney, 1900)",
+                  "Never more than 2n, and 2n is reached\non grids as big as 78 × 78",
+                  "Conjectured since 1968: huge grids fall\nshort of 2n, near 1.8n (Guy & Kelly)"], s, start=0.4,
+            step=1.4, y0=0.7, dy=0.16, size=14)
+    text(fig, 0.5, 0.17, "Still unsolved. Our counts don't settle it;\nthey add checked data around it.", size=13,
+         color=INK2, ha="center", alpha=ease((s - 4.6) / 0.6))
+
+
 def s_end(fig, s):
     text(fig, 0.5, 0.66, "All code, logs and data,\nwith a one-command check", size=19, weight="bold", ha="center",
          alpha=ease(s / 0.7))
@@ -294,9 +316,9 @@ def s_end(fig, s):
          ha="center", alpha=ease((s - 1.3) / 0.7))
 
 
-SCENES = [(3.0, s_title), (7.0, s_puzzle), (4.4, s_symmetry), (8.0, s_square_example), (6.4, s_families),
-          (8.6, s_gcd), (7.6, s_why_stopped), (7.6, s_how), (5.6, s_bars), (5.6, s_why500), (7.0, s_sure),
-          (5.4, s_checks), (6.4, s_users), (4.8, s_end)]
+SCENES = [(3.0, s_title), (7.0, s_why), (7.0, s_puzzle), (4.4, s_symmetry), (8.0, s_square_example),
+          (6.4, s_families), (8.6, s_gcd), (7.6, s_why_stopped), (7.6, s_how), (5.6, s_bars), (8.8, s_why500),
+          (7.0, s_sure), (5.4, s_checks), (6.4, s_users), (7.6, s_open), (4.8, s_end)]
 
 
 def main():
