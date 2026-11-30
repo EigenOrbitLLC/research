@@ -169,7 +169,7 @@ def main():
     fig = new_page()
     fig.text(L, 0.962, f"{total_new} new terms for eight no-three-in-line OEIS sequences", fontsize=15,
              fontweight="bold", color=INK)
-    fig.text(L, 0.942, "EigenOrbit Research  ·  version 2, 29 November 2026  ·  page 1 of 2: the problem, why it "
+    fig.text(L, 0.942, "EigenOrbit Research  ·  version 3, 30 November 2026  ·  page 1 of 2: the problem, why it "
              "had stopped, how we extended it", fontsize=8.8, color=INK2)
 
     y = head(fig, 0.905, "1. The puzzle")
@@ -234,21 +234,23 @@ def main():
              "n = 16, where none existed. The 'left unchanged' counts were the missing piece, and they are our work: a "
              "symmetric placement is pinned down by a fraction of its dots, so there are far fewer of them and they are "
              "quick to count. Two separately written programs counted every one and had to agree, and every division "
-             "had to come out exact. That took the 3-dot triangle-shaped sequence from n = 17 to n = 500.", size=8.2)
+             "had to come out exact. That took the 3-dot triangle-shaped sequence from n = 17 to n = 500. Those "
+             f"{len(new_terms['A234351'])} were the easy part, since their full count was already published; the other "
+             f"{total_new - len(new_terms['A234351'])} needed a search.", size=8.2)
 
     y = head(fig, y, "6. Who can use this, honestly")
     y = para(fig, y, "A small audience: people working on lattice-point counting and gcd sums, who can test formulas "
              "against more data; anyone writing similar programs, who can check against known values; and teachers, "
              "since the 3 × 3 example is a clean, hands-on illustration of Burnside's lemma. The mathematics is "
-             "classical; what's new is the computation and its checks. It does not touch the open question of the "
-             "largest no-three-in-line sets.", size=8.2)
+             "classical; what's new is the computation and its checks. It does not touch the big open question, how "
+             "many dots fit on a huge grid, which is still unsolved.", size=8.2)
     assert y > 0.012, f"page 1 overflow: {y}"
     page1 = fig
 
     # ============================ page 2: results and evidence ============================
     fig = new_page()
     fig.text(L, 0.962, "Results, checks and evidence", fontsize=15, fontweight="bold", color=INK)
-    fig.text(L, 0.942, "EigenOrbit Research  ·  version 2, 29 November 2026  ·  page 2 of 2", fontsize=8.8,
+    fig.text(L, 0.942, "EigenOrbit Research  ·  version 3, 30 November 2026  ·  page 2 of 2", fontsize=8.8,
              color=INK2)
     head(fig, 0.905, "Which terms are new")
     fig.text(L + 0.40, 0.906, "■", color=OLD, fontsize=11); fig.text(L + 0.42, 0.906, "already in the OEIS",
@@ -314,7 +316,8 @@ def main():
           "brute-force script, which could not find its data file in this repository's layout; rewrote this summary "
           "so the problem is stated first." +
           (" A full re-run of every logged count passed: 1,221 checks, 0 failures (evidence/verify_full_20261128.log)." if full_ok else ""))
-    y = para(fig, y, "Version 1, 27 Nov 2026: 637 terms, published on eigenorbit.ai/research.\n" + v2 +
+    v3 = "Version 3, 30 Nov 2026: same 638 terms; adds why we did this, the easy part and the open question."
+    y = para(fig, y, "Version 1, 27 Nov 2026: 637 terms, published on eigenorbit.ai/research.\n" + v2 + "\n" + v3 +
              "\nContact: hello@eigenorbit.ai")
     assert y > 0.02, f"page 2 overflow: {y}"
     page2 = fig
