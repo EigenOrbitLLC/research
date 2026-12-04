@@ -54,6 +54,9 @@ separately written programs that had to agree. On top of that:
 - [`oeis/`](oeis/): the eight b-files, in the OEIS's format.
 - [`evidence/`](evidence/): every program, run script, log and input file behind the terms.
   [`evidence/README.md`](evidence/README.md) maps each term to the programs and logs it came from.
+- [`wormhole-traversal-time/`](wormhole-traversal-time/): a separate note. The crossing-time formulas in a 2026
+  Phys. Rev. D wormhole paper (Mehulić and Prokopec) contain a slip that does not change its conclusions; the note gives
+  the corrected formulas, a one-command numerical check, and a Lean proof in [`lean/`](lean/).
 
 ## Credit and status
 - Most of the raw totals (every placement, with rotated and mirrored copies counted separately) come from
@@ -80,6 +83,8 @@ separately written programs that had to agree. On top of that:
   - which 483 terms were the easy part, where the full count was already published;
   - the big open question, which this work doesn't solve;
   - the same three points added to the video.
+- **4 Dec 2026:** added [`wormhole-traversal-time/`](wormhole-traversal-time/), a correction note on a wormhole paper,
+  with its Lean proof in [`lean/`](lean/). The OEIS terms are unchanged.
 
 ## License
 Code is MIT-licensed (see [`LICENSE`](LICENSE)). Data and documents are under
