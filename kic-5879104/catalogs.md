@@ -45,6 +45,17 @@ We matched the alert times to unique red exposures in [ZTF DR24](https://irsa.ip
 
 We checked both the background source and nearby entries because a reported variable may inherit the name of a brighter target in the same pixels. The closest SIMBAD entry was the red giant UCAC4 656-073827 at 12.88 arcseconds, also identified as KIC 5879114. A review of the titles of its 11 indexed papers turned up work on red giants, oscillations and stellar parameters. None of the titles identified this eclipse pair.
 
+## Positions at the same epoch
+
+The [Gaia DR4 catalog](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html) gives both directions at J2017.5. The angular separation between these directions is **12.6871 arcseconds**.
+
+| Star | Gaia DR4 source | Right ascension (°) | Declination (°) |
+| --- | --- | ---: | ---: |
+| KIC 5879104 | 2053560723360107264 | 292.722137923 | +41.107501318 |
+| KIC 5879114 | 2053560826439325440 | 292.724656048 | +41.110471199 |
+
+**Correction to the summary, 15 December 2026.** The earlier figure of 12.88 arcseconds was the distance from the search center to the nearest SIMBAD record. The returned position for UCAC4 656-073827 was 292.724705314°, +41.110510728°. That catalog lookup remains in the [query log](data/catalog-checks.csv). The [pixel fits](methods.md) already used Gaia positions adjusted for proper motion at each observing date. This change to the summary leaves the measurements and the orbit unchanged.
+
 ## Binary and variability lists
 
 | Check | Result |

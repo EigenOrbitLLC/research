@@ -14,7 +14,7 @@ The light drops by about 21%, returns to normal, and drops by about 11% just 8.4
 
 ## Which star dimmed?
 
-The brighter star in these Kepler images is a red giant 12.88 arcseconds away. We checked which star lost light using the original detector pixels and a separate ground-based survey.
+The brighter star in these Kepler images is a red giant. [Gaia puts the two stars 12.69 arcseconds apart](catalogs.md#positions-at-the-same-epoch). We checked which star lost light using the original detector pixels and a separate ground-based survey.
 
 - **Kepler pixels.** Using one pixel per quarter with no input period or eclipse times, we recovered two trains at 39.79423 and 39.79449 days. In four spacecraft orientations, the deep and shallow eclipse images both point to KIC 5879104. Its projected position lies within 0.20 pixel of every fit. The next cataloged star is at least 1.21 pixels away.
 - **Zwicky Transient Facility.** On five and six nights respectively, ZTF caught the two dips at the times predicted from Kepler. Their fitted depths were 21.6% and 9.1%. At the same phases the red giant showed less than 0.1% loss in either fit.
