@@ -25,7 +25,11 @@ The brighter star in these Kepler images is a red giant 12.88 arcseconds away. W
 
 The star is **KIC 5879104**, also called TIC 137759612 and Gaia DR3 2053560723360107264. The public [Kepler Bonus light curve](https://archive.stsci.edu/hlsp/kbonus-bkg) comes from pixels collected for the nearby red giant KIC 5879114.
 
-[Heinze et al. (2018)](https://doi.org/10.3847/1538-3881/aae47f) had already flagged this exact star as a possible variable. Their ATLAS catalog lists the variability as `dubious` and leaves the adopted period blank. We found no earlier report of this 39.794-day eclipse pair in the [records we checked](catalogs.md). Our contribution is a testable orbital interpretation of publicly available light. We make **no claim of first discovery**. If you know an earlier ephemeris or identification, please send the reference to hello@eigenorbit.ai.
+[Heinze et al. (2018)](https://doi.org/10.3847/1538-3881/aae47f) had already flagged this exact star as a possible variable. Their ATLAS catalog lists the variability as `dubious` and leaves the adopted period blank.
+
+ZTF also issued alerts for this star as **ZTF22abbmgvg**. Three exposures from 2022 and 2024 fall inside the predicted deep eclipse. They are already counted in our ground test. ALeRCE’s automated classifier ranked an eclipsing-binary class second. Its [period fields were empty](catalogs.md#ztf-alerts-on-three-nights).
+
+We found no earlier report of this 39.794-day eclipse pair in the [records we checked](catalogs.md). Our contribution is a testable orbital interpretation of publicly available light. We make **no claim of first discovery**. If you know an earlier ephemeris or identification, please send the reference to hello@eigenorbit.ai.
 
 ## Best-fitting orbit
 
@@ -89,5 +93,7 @@ We used the original Kepler target-pixel data and the [Kepler response model of 
 Ground measurements are from the [Zwicky Transient Facility](https://irsa.ipac.caltech.edu/Missions/ztf.html) at Palomar Observatory. The National Science Foundation and ZTF partner institutions support the survey. We thank the Caltech Optical Observatories, IPAC and University of Washington operations teams. The [survey](https://doi.org/10.1088/1538-3873/aaecbe) and [data system](https://doi.org/10.1088/1538-3873/aae8ac) are described by Bellm et al. and Masci et al. The NASA/IPAC Infrared Science Archive at Caltech provided the [public data](https://irsa.ipac.caltech.edu/data_use_terms.html) under NASA contract.
 
 This work uses data from [ESA’s Gaia mission](https://www.cosmos.esa.int/gaia), processed by the [Gaia Data Processing and Analysis Consortium](https://www.cosmos.esa.int/web/gaia/dpac/consortium). National institutions, especially those participating in the Gaia Multilateral Agreement, fund DPAC. See the Gaia Collaboration papers on the [mission](https://arxiv.org/abs/1609.04153), [DR3](https://arxiv.org/abs/2208.00211) and [DR4](https://arxiv.org/abs/2612.06191), and the [data credits](https://gea.esac.esa.int/archive/documentation/GDR4/Miscellaneous/sec_credit_and_citation_instructions/).
+
+We used [Fink](https://doi.org/10.1093/mnras/staa3602) and the [ALeRCE broker](https://science.alerce.online/) to trace ZTF alerts. We thank both teams for their public services. See also the ALeRCE papers on [light curves](https://arxiv.org/abs/2008.03311) and [image stamps](https://arxiv.org/abs/2008.03309).
 
 We thank the teams behind SIMBAD and VizieR at CDS, Strasbourg, the AAVSO International Variable Star Index and the Kepler and TESS eclipsing binary catalogs. The code follows the repository’s MIT license. Original archive products and external catalogs retain their original terms and attributions.

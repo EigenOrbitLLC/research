@@ -10,6 +10,24 @@ We searched for an earlier identification of an eclipsing system at this positio
 
 The underlying Kepler measurements and background light curve were already public. We used the [Kepler Bonus background product](https://doi.org/10.17909/7jbr-w430) made by Jorge Martinez-Palomera, Christina Hedges and Jessie Dotson.
 
+## ZTF alerts on three nights
+
+The [Fink cone search](https://api.ztf.fink-portal.org/api/v1/conesearch?ra=292.72213792&dec=41.10750132&radius=20&output-format=json) returns **ZTF22abbmgvg**, 0.332 arcseconds from KIC 5879104. Its class reads `Unknown`. A separate cross-match field reports `Fail 500`, which provides no evidence either way. The [ALeRCE position](https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg) is 0.341 arcseconds from the same star.
+
+[Fink](https://api.ztf.fink-portal.org/api/v1/objects?objectId=ZTF22abbmgvg&output-format=json) reports three negative difference detections in the red band. [ALeRCE](https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg/detections) reports four. Two of the ALeRCE records have the same time and exposure. All three exposures are already in our [ground data](data/ztf.csv). They contribute **no extra observations** to the ground test.
+
+| UTC date | ZTF exposure | Cycle | Hours from deep minimum | KIC 5879104 flux | Red giant flux |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2022-08-20 | 205732567 | 120 | −0.913 | 0.80551 | 1.00116 |
+| 2022-09-29 | 209715300 | 121 | −0.149 | 0.78133 | 1.00200 |
+| 2024-12-03 | 289310447 | 141 | +1.326 | 0.86340 | 0.98635 |
+
+We matched the alert times to unique red exposures in [ZTF DR24](https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=728212400040091&COLLECTION=ztf_dr24&BAD_CATFLAGS_MASK=65535&FORMAT=CSV) within 0.0000001 day. We then used the barycentric midpoints in our ground table and the Kepler fit to all 24 eclipses. Each offset lies within the deep eclipse. The flux columns are normalized direct photometry, with 1 representing the usual brightness. An alert selects an unusual exposure, so this table cannot measure how often the orbit predicts a dip.
+
+**An automated hint of eclipses.** The [ALeRCE light curve classifier](https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg/probabilities) (`LC_classifier_BHRF_forced_phot(beta)` v1.0.7) ranked CV/Nova first (0.1996), EA (an eclipsing-binary class) second (0.0946) and EB/EW eighth (0.0628). A separate image classifier ranked “bogus” first (0.5408). These are model scores. They establish neither an orbital solution nor the date the classification was first made. The [feature table](https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg/features) has null values for the multiband period and both individual band periods.
+
+[Check the alert identification](alert_check.py) with `python alert_check.py --download`. The [eight-source log](data/alert-checks.csv) includes a Fink control field and the DR24 query. The script stops if response bytes have changed. A change may reflect an updated archive or a different ordering. See the script for the offline option.
+
 ## Names and positions
 
 | Identifier | Value |
@@ -22,6 +40,7 @@ The underlying Kepler measurements and background light curve were already publi
 | ATLAS | J292.7221+41.1075 |
 | ATLAS table 4 object ID | 157322927221409641 |
 | Kepler target whose stamp contains the candidate | KIC 5879114, TIC 137759599, Gaia DR3 2053560826439325440 |
+| ZTF alert object | ZTF22abbmgvg |
 | ZTF DR24 light-curve object IDs | 1766203300034735, 1766103300004989, 728212400040091, 728112400031625 |
 
 We checked both the background source and nearby entries because a reported variable may inherit the name of a brighter target in the same pixels. The closest SIMBAD entry was the red giant UCAC4 656-073827 at 12.88 arcseconds, also identified as KIC 5879114. A review of the titles of its 11 indexed papers turned up work on red giants, oscillations and stellar parameters. None of the titles identified this eclipse pair.

@@ -1,0 +1,9 @@
+source,date_utc,records,bytes,sha256,url
+objectFink17,2026-12-15,1,361,564a0032873d048b378c2aa70d94bd6caf037e7b4e6bd3257ff821b3b7fba9e5,https://api.ztf.fink-portal.org/api/v1/conesearch?ra=292.72213792&dec=41.10750132&radius=20&output-format=json
+sampleFink17,2026-12-15,1,359,a32d0f6a47784132a876c0c7585183f2ed86a6401ef81a889d2b5e6d1e89ee08,https://api.ztf.fink-portal.org/api/v1/conesearch?ra=193.822&dec=2.89732&radius=5&output-format=json
+finkByName,2026-12-15,3,11161,467605f80fb17284108dbebe232609802a9de70f47b03e6c409426399ea1cc47,https://api.ztf.fink-portal.org/api/v1/objects?objectId=ZTF22abbmgvg&output-format=json
+alerceobject,2026-12-15,1,493,34ea13a17bb3489425a4bf55de1cb888bf3cfcf9667aa41f7a830d60392859fd,https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg
+alercemodel,2026-12-15,27,4214,477215d3bd46d6a8561e446eaa3ef555f3917ec607b9422573b24070421dc4ba,https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg/probabilities
+alercefeatures,2026-12-15,209,16024,935be587a3727b135ac56d001359a802ad92e92142540979541703f78af8644e,https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg/features
+alerceepochs,2026-12-15,4,2440,c8812ffb29b1e271af572a8aedd1a36980796e6fdd3fbb4a91b835efaec0ff25,https://api.alerce.online/ztf/v1/objects/ZTF22abbmgvg/detections
+red728212400040091,2026-12-15,1114,286733,f8d3d47d2374f10c3de8413d2b30a1972b7881a033338763073f693f36f1e01c,https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=728212400040091&COLLECTION=ztf_dr24&BAD_CATFLAGS_MASK=65535&FORMAT=CSV
