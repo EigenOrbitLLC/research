@@ -29,6 +29,8 @@ The star is **KIC 5879104**, also called TIC 137759612 and Gaia DR3 205356072336
 
 ZTF also issued alerts for this star as **ZTF22abbmgvg**. Three exposures from 2022 and 2024 fall inside the predicted deep eclipse. They are already counted in our ground test. ALeRCE’s automated classifier ranked an eclipsing-binary class second. Its [period fields were empty](catalogs.md#ztf-alerts-on-three-nights).
 
+A second binary has a period close to one quarter of ours. If the deep eclipse repeated exactly every quarter of our orbit, Kepler would have caught 46 more. [None of those 46 windows showed a drop above 0.10%](timing-audit.md). Keeping the other binary’s own period and timing gives 47 extra windows, all with losses below 0.14%.
+
 We found no earlier report of this 39.794-day eclipse pair in the [records we checked](catalogs.md). Our contribution is a testable orbital interpretation of publicly available light. We make **no claim of first discovery**. If you know an earlier ephemeris or identification, please send the reference to hello@eigenorbit.ai.
 
 ## Best-fitting orbit

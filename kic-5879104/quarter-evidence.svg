@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 452" width="960" height="452" role="img" aria-labelledby="title desc">
+<title id="title">Does KIC 5879104 dim every 9.95 days?</title>
+<desc id="desc">The two known eclipses lose a median 18.36% and 9.47% of the light. All 46 intervening windows are within 0.23% of zero.</desc>
+<rect width="960" height="452" fill="#fbfcfa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="40" font-size="27" fill="#192f3c" font-weight="bold" text-anchor="start">Does KIC 5879104 dim every 9.95 days?</text>
+<text x="30" y="69" font-size="18" fill="#4d6470" font-weight="400" text-anchor="start">Each dot is one Kepler window. The bars show the median loss of light.</text>
+<text x="247" y="114" font-size="18" fill="#07665e" font-weight="bold" text-anchor="middle">Observed eclipses</text>
+<text x="666" y="114" font-size="18" fill="#8b4419" font-weight="bold" text-anchor="middle">Extra eclipses a shorter cycle would require</text>
+<path d="M418 97L418 416" stroke="#bcc9c7" stroke-width="1"/>
+<text x="63" y="355.0" font-size="15" fill="#435b66" font-weight="400" text-anchor="end">0%</text>
+<path d="M77 350.0L929 350.0" stroke="#bdcacc" stroke-width="1"/>
+<text x="63" y="307.0" font-size="15" fill="#435b66" font-weight="400" text-anchor="end">5%</text>
+<path d="M77 302.0L929 302.0" stroke="#dce4e3" stroke-width="1"/>
+<text x="63" y="259.0" font-size="15" fill="#435b66" font-weight="400" text-anchor="end">10%</text>
+<path d="M77 254.0L929 254.0" stroke="#dce4e3" stroke-width="1"/>
+<text x="63" y="211.0" font-size="15" fill="#435b66" font-weight="400" text-anchor="end">15%</text>
+<path d="M77 206.0L929 206.0" stroke="#dce4e3" stroke-width="1"/>
+<text x="63" y="163.0" font-size="15" fill="#435b66" font-weight="400" text-anchor="end">20%</text>
+<path d="M77 158.0L929 158.0" stroke="#dce4e3" stroke-width="1"/>
+<circle cx="112.0" cy="167.00" r="3" fill="#07665e"/>
+<circle cx="121.3" cy="177.27" r="3" fill="#07665e"/>
+<circle cx="130.5" cy="177.43" r="3" fill="#07665e"/>
+<circle cx="139.8" cy="175.23" r="3" fill="#07665e"/>
+<circle cx="149.1" cy="168.52" r="3" fill="#07665e"/>
+<circle cx="158.4" cy="174.53" r="3" fill="#07665e"/>
+<circle cx="167.6" cy="184.66" r="3" fill="#07665e"/>
+<circle cx="176.9" cy="178.80" r="3" fill="#07665e"/>
+<circle cx="186.2" cy="171.79" r="3" fill="#07665e"/>
+<circle cx="195.5" cy="171.13" r="3" fill="#07665e"/>
+<circle cx="204.7" cy="172.91" r="3" fill="#07665e"/>
+<circle cx="214.0" cy="167.08" r="3" fill="#07665e"/>
+<path d="M107 173.72L219 173.72" stroke="#07665e" stroke-width="1.5"/>
+<text x="163" y="154" font-size="17" fill="#07665e" font-weight="bold" text-anchor="middle">18.36%</text>
+<text x="163" y="384" font-size="17" fill="#192f3c" font-weight="400" text-anchor="middle">Deep eclipse</text>
+<text x="163" y="408" font-size="16" fill="#4d6470" font-weight="400" text-anchor="middle">12 windows</text>
+<circle cx="280.0" cy="255.53" r="3" fill="#07665e"/>
+<circle cx="289.3" cy="261.52" r="3" fill="#07665e"/>
+<circle cx="298.5" cy="259.21" r="3" fill="#07665e"/>
+<circle cx="307.8" cy="263.33" r="3" fill="#07665e"/>
+<circle cx="317.1" cy="258.62" r="3" fill="#07665e"/>
+<circle cx="326.4" cy="257.95" r="3" fill="#07665e"/>
+<circle cx="335.6" cy="259.58" r="3" fill="#07665e"/>
+<circle cx="344.9" cy="263.89" r="3" fill="#07665e"/>
+<circle cx="354.2" cy="259.39" r="3" fill="#07665e"/>
+<circle cx="363.5" cy="254.90" r="3" fill="#07665e"/>
+<circle cx="372.7" cy="258.93" r="3" fill="#07665e"/>
+<circle cx="382.0" cy="249.35" r="3" fill="#07665e"/>
+<path d="M275 259.07L387 259.07" stroke="#07665e" stroke-width="1.5"/>
+<text x="331" y="236" font-size="17" fill="#07665e" font-weight="bold" text-anchor="middle">9.47%</text>
+<text x="331" y="384" font-size="17" fill="#192f3c" font-weight="400" text-anchor="middle">Shallow eclipse</text>
+<text x="331" y="408" font-size="16" fill="#4d6470" font-weight="400" text-anchor="middle">12 windows</text>
+<circle cx="449.0" cy="349.93" r="3" fill="#8b4419"/>
+<circle cx="455.8" cy="350.31" r="3" fill="#8b4419"/>
+<circle cx="462.6" cy="349.10" r="3" fill="#8b4419"/>
+<circle cx="469.4" cy="349.22" r="3" fill="#8b4419"/>
+<circle cx="476.2" cy="349.95" r="3" fill="#8b4419"/>
+<circle cx="483.0" cy="349.78" r="3" fill="#8b4419"/>
+<circle cx="489.8" cy="350.01" r="3" fill="#8b4419"/>
+<circle cx="496.6" cy="350.69" r="3" fill="#8b4419"/>
+<circle cx="503.4" cy="349.99" r="3" fill="#8b4419"/>
+<circle cx="510.2" cy="350.78" r="3" fill="#8b4419"/>
+<circle cx="517.0" cy="349.81" r="3" fill="#8b4419"/>
+<circle cx="523.8" cy="349.36" r="3" fill="#8b4419"/>
+<circle cx="530.6" cy="349.48" r="3" fill="#8b4419"/>
+<circle cx="537.4" cy="349.87" r="3" fill="#8b4419"/>
+<circle cx="544.2" cy="350.37" r="3" fill="#8b4419"/>
+<circle cx="551.0" cy="350.02" r="3" fill="#8b4419"/>
+<path d="M444 349.94L556 349.94" stroke="#8b4419" stroke-width="1.5"/>
+<text x="500" y="336" font-size="17" fill="#8b4419" font-weight="bold" text-anchor="middle">0.006%</text>
+<text x="500" y="384" font-size="17" fill="#192f3c" font-weight="400" text-anchor="middle">One quarter</text>
+<text x="500" y="408" font-size="16" fill="#4d6470" font-weight="400" text-anchor="middle">16 windows</text>
+<circle cx="615.0" cy="349.66" r="3" fill="#8b4419"/>
+<circle cx="622.3" cy="352.17" r="3" fill="#8b4419"/>
+<circle cx="629.6" cy="350.49" r="3" fill="#8b4419"/>
+<circle cx="636.9" cy="349.60" r="3" fill="#8b4419"/>
+<circle cx="644.1" cy="350.27" r="3" fill="#8b4419"/>
+<circle cx="651.4" cy="350.11" r="3" fill="#8b4419"/>
+<circle cx="658.7" cy="349.51" r="3" fill="#8b4419"/>
+<circle cx="666.0" cy="351.20" r="3" fill="#8b4419"/>
+<circle cx="673.3" cy="349.39" r="3" fill="#8b4419"/>
+<circle cx="680.6" cy="350.46" r="3" fill="#8b4419"/>
+<circle cx="687.9" cy="349.74" r="3" fill="#8b4419"/>
+<circle cx="695.1" cy="349.76" r="3" fill="#8b4419"/>
+<circle cx="702.4" cy="350.21" r="3" fill="#8b4419"/>
+<circle cx="709.7" cy="350.48" r="3" fill="#8b4419"/>
+<circle cx="717.0" cy="350.52" r="3" fill="#8b4419"/>
+<path d="M610 350.21L722 350.21" stroke="#8b4419" stroke-width="1.5"/>
+<text x="666" y="336" font-size="17" fill="#8b4419" font-weight="bold" text-anchor="middle">-0.022%</text>
+<text x="666" y="384" font-size="17" fill="#192f3c" font-weight="400" text-anchor="middle">One half</text>
+<text x="666" y="408" font-size="16" fill="#4d6470" font-weight="400" text-anchor="middle">15 windows</text>
+<circle cx="781.0" cy="349.59" r="3" fill="#8b4419"/>
+<circle cx="788.3" cy="350.22" r="3" fill="#8b4419"/>
+<circle cx="795.6" cy="351.34" r="3" fill="#8b4419"/>
+<circle cx="802.9" cy="349.21" r="3" fill="#8b4419"/>
+<circle cx="810.1" cy="350.06" r="3" fill="#8b4419"/>
+<circle cx="817.4" cy="349.38" r="3" fill="#8b4419"/>
+<circle cx="824.7" cy="350.72" r="3" fill="#8b4419"/>
+<circle cx="832.0" cy="349.13" r="3" fill="#8b4419"/>
+<circle cx="839.3" cy="349.05" r="3" fill="#8b4419"/>
+<circle cx="846.6" cy="350.11" r="3" fill="#8b4419"/>
+<circle cx="853.9" cy="350.06" r="3" fill="#8b4419"/>
+<circle cx="861.1" cy="349.81" r="3" fill="#8b4419"/>
+<circle cx="868.4" cy="349.46" r="3" fill="#8b4419"/>
+<circle cx="875.7" cy="349.44" r="3" fill="#8b4419"/>
+<circle cx="883.0" cy="349.58" r="3" fill="#8b4419"/>
+<path d="M776 349.59L888 349.59" stroke="#8b4419" stroke-width="1.5"/>
+<text x="832" y="336" font-size="17" fill="#8b4419" font-weight="bold" text-anchor="middle">0.043%</text>
+<text x="832" y="384" font-size="17" fill="#192f3c" font-weight="400" text-anchor="middle">Three quarters</text>
+<text x="832" y="408" font-size="16" fill="#4d6470" font-weight="400" text-anchor="middle">15 windows</text>
+<text x="30" y="437" font-size="15" fill="#4d6470" font-weight="400" text-anchor="start">Fractions refer to the 39.794-day period after the deep eclipse. Negative loss means a slight brightening.</text>
+</g>
+</svg>
