@@ -1,4 +1,20 @@
-# 638 new terms for eight no-three-in-line sequences in the OEIS
+# EigenOrbit Research
+
+### [An uneven pair of eclipses in KIC 5879104](kic-5879104/)
+
+**15 December 2026** · Kepler recorded a deep eclipse and a shallower one just 8.49 days later. The next deep eclipse took another 31.30 days to arrive. Our fit to 24 eclipses suggests two stars in an eccentric 39.794-day orbit. Later observations from the Zwicky Transient Facility agree with the timing.
+
+[![Measured Kepler eclipses and later timing residuals](kic-5879104/eclipses.svg)](kic-5879104/)
+
+ATLAS had already flagged possible variability. We found no earlier report of this eclipse pair in the records we checked. This is a candidate interpretation with no claim of priority.
+
+[Reproduce the orbit](kic-5879104/#run-the-analysis) · [Check the pixels and ground data](kic-5879104/methods.md) · [Earlier reports](kic-5879104/catalogs.md)
+
+Other work includes a [correction to a wormhole crossing-time formula](wormhole-traversal-time/) and our open combinatorics project below.
+
+---
+
+## 638 new terms for eight no-three-in-line sequences in the OEIS
 
 EigenOrbit Research · November 2026 · AI-assisted, independently checked
 
@@ -87,6 +103,8 @@ separately written programs that had to agree. On top of that:
   with its Lean proof in [`lean/`](lean/). The OEIS terms are unchanged.
 
 ## License
+The KIC 5879104 analysis includes [credits and source terms](kic-5879104/#sources-and-acknowledgments) for the external astronomical observations.
+
 Code is MIT-licensed (see [`LICENSE`](LICENSE)). Data and documents are under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the OEIS data they extend.
 

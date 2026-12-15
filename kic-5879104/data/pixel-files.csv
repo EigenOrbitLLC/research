@@ -1,0 +1,9 @@
+quarter,season,module,output,channel,kind,url,size_bytes,sha256
+2,0,8,4,24,pixels,https://archive.stsci.edu/missions/kepler/target_pixel_files/0058/005879114/kplr005879114-2009259160929_lpd-targ.fits.gz,1932891,62997332f8384b7f884115e14d496c818a785e299349942042da4d5a768ea0af
+2,0,8,4,24,response,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr08.4_2011265_prf.fits,6079680,44db67990d8cc6c83e9a094dc1a20064702397255e128b210ab889889ff0d04e
+11,1,12,4,40,pixels,https://archive.stsci.edu/missions/kepler/target_pixel_files/0058/005879114/kplr005879114-2012004120508_lpd-targ.fits.gz,2760181,81d31b34a5217330085ab30bd4b81c2d402558b274ee0ddae041c1d0a471782b
+11,1,12,4,40,response,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr12.4_2011265_prf.fits,6079680,aa6e540ebb7cc88160c2f67361bcff1e3cfffa075a63afcb4b4d9520592451e2
+12,2,18,4,64,pixels,https://archive.stsci.edu/missions/kepler/target_pixel_files/0058/005879114/kplr005879114-2012088054726_lpd-targ.fits.gz,2441331,c17b3a97deb48cfc62a1059f4a3741f2afaac06240c5b95efb7d30ada9ea12ed
+12,2,18,4,64,response,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr18.4_2011265_prf.fits,6079680,5c25de79cb48b696e2d5e72724cad7b2ae35b97c1ef35b97e538a0235411d231
+13,3,14,4,48,pixels,https://archive.stsci.edu/missions/kepler/target_pixel_files/0058/005879114/kplr005879114-2012179063303_lpd-targ.fits.gz,2389599,894f2d53e05c9b18ad34e1e464eb6ca84abf27f995cb49c8e0eff81e38a2793f
+13,3,14,4,48,response,https://archive.stsci.edu/missions/kepler/fpc/prf/kplr14.4_2011265_prf.fits,6079680,ef583f6f3e6a39d157bfb099fe8e0b061d18c3f35cb4cf7744f066d8ac0ce8f8
