@@ -10,7 +10,7 @@ The light drops by about 21%, returns to normal, and drops by about 11% just 8.4
 
 **A timing test.** We fitted the orbit to 12 early eclipses and used it to predict 12 later ones. Eleven were within 48 seconds of the fitted event times. The last arrived 3 minutes 20 seconds early. The root mean square timing difference was 1.014 minutes. This is a retrospective check. The approximate period was known from the original search, and the 48-second summary was chosen after inspecting the residuals. Kepler integrated these data for about 29.4 minutes per exposure. The sub-minute values describe fitted midpoints, with no claim of sub-minute sampling or absolute timing precision.
 
-[All 24 timings](data/events.csv) · [455 measurements](data/photometry.csv) · [Pixel and ground tests](methods.md) · [Prior reports](catalogs.md) · [Run the analysis](#run-the-analysis)
+[All 24 timings](data/events.csv) · [455 measurements](data/photometry.csv) · [Pixel and ground tests](methods.md) · [24 eclipse images](images.md) · [Prior reports](catalogs.md) · [Run the analysis](#run-the-analysis)
 
 ## Could Kepler predict what TESS saw years later?
 
@@ -22,10 +22,20 @@ Yes. The same clock predicted **six more eclipses** in TESS images we had yet to
 
 The brighter star in these Kepler images is a red giant. [Gaia puts the two stars 12.69 arcseconds apart](catalogs.md#positions-at-the-same-epoch). We checked which star lost light using the original detector pixels and a separate ground-based survey.
 
-- **Kepler pixels.** Using one pixel per quarter with no input period or eclipse times, we recovered two trains at 39.79423 and 39.79449 days. In four spacecraft orientations, the deep and shallow eclipse images both point to KIC 5879104. Its projected position lies within 0.20 pixel of every fit. The next cataloged star is at least 1.21 pixels away.
+- **Kepler pixels.** Using one pixel per quarter with no input period or eclipse times, we recovered two trains at 39.79423 and 39.79449 days. In four spacecraft orientations, the deep and shallow eclipse images both point to KIC 5879104. In those four quarters the combined fits for each eclipse type lie within 0.20 pixel of the target. The next cataloged star is at least 1.21 pixels away.
 - **Zwicky Transient Facility.** On five and six nights respectively, ZTF caught the two dips at the times predicted from Kepler. Their fitted depths were 21.6% and 9.1%. At the same phases the red giant showed less than 0.1% loss in either fit.
 
 [Check the images, alternative fits, timing controls and ZTF measurements](methods.md). One unresolved issue is whether a still closer, uncataloged source contributes light.
+
+### Checking all 24 images
+
+We added the remaining five quarters and fitted each eclipse separately. **All 24 images favor KIC 5879104 over the other cataloged stars** that put at least 5% of their modeled light on the measured pixels. When the position could move freely, 23 of 24 fits landed within 0.18 pixel of the target. A position outside the frame fit one image better. It also won six other comparisons on the same detector. It lost all 16 comparisons on the other three detectors.
+
+[See the pixel images, the competing location and all 248 artificial tests](images.md)
+
+We also asked whether two abrupt changes in brightness could explain the events. The orbit fitted to the first 12 eclipses predicted the shape and depth of **all 12 later eclipses** better than the best pair of jumps in the main Kepler Bonus light curve. In simple aperture measurements it won 10 of 12. The two exceptions in quarter 11 still point to KIC 5879104 in the original images.
+
+[Compare the predicted and measured shapes, including the two exceptions](discontinuities.md)
 
 ## What was known
 
@@ -37,7 +47,7 @@ ZTF also issued alerts for this star as **ZTF22abbmgvg**. Three exposures from 2
 
 A second binary has a period close to one quarter of ours. If the deep eclipse repeated exactly every quarter of our orbit, Kepler would have caught 46 more. [None of those 46 windows showed a drop above 0.10%](timing-audit.md). Keeping the other binary’s own period and timing gives 47 extra windows, all with losses below 0.14%.
 
-We found no earlier report of this 39.794-day eclipse pair in the [records we checked](catalogs.md). Our contribution is a testable orbital interpretation of publicly available light. We make **no claim of first discovery**. If you know an earlier ephemeris or identification, please send the reference to hello@eigenorbit.ai.
+We found no earlier report of this 39.794-day eclipse pair in the [records we checked](catalogs.md), including [both versions of two revised catalogs](catalogs.md#testing-original-and-corrected-binary-catalogs). Our contribution is a testable orbital interpretation of publicly available light. We make **no claim of first discovery**. If you know an earlier ephemeris or identification, please send the reference to hello@eigenorbit.ai.
 
 ## Best-fitting orbit
 

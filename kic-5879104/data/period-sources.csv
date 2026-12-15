@@ -1,0 +1,9 @@
+label,filename,size,sha256,table_sha256,url
+liu1,liu1.txt,3738066,940e27beb77fc40bd58760b0ea149eaa9359927a184eaa451e50512fa21c4df1,940e27beb77fc40bd58760b0ea149eaa9359927a184eaa451e50512fa21c4df1,https://content.cld.iop.org/journals/0067-0049/285/1/5/revision1/apjsae6eeet2_mrt.txt
+liu2,liu2.txt,3166015,1c5386d76decee91b76dbf1ae80efe164bff298d6b09d9142c8dd112c5d30141,1c5386d76decee91b76dbf1ae80efe164bff298d6b09d9142c8dd112c5d30141,https://content.cld.iop.org/journals/0067-0049/287/2/88/revision1/apjsaebf96t2_mrt.txt
+specEB,specEB.csv,89261,bb786692852cd49f572280ba50c7c2716485a73a279fba6b8bfbb745633d697f,bb786692852cd49f572280ba50c7c2716485a73a279fba6b8bfbb745633d697f,https://zenodo.org/api/records/23944330/files/Catalog2.csv/content
+mainseqEB,mainseqEB.csv,34697,5251d1ac49f3492b1d6ce6f21d961b5b134e6258a80640731e5fed6e9dfe4cf6,5251d1ac49f3492b1d6ce6f21d961b5b134e6258a80640731e5fed6e9dfe4cf6,https://zenodo.org/api/records/23944330/files/MS_Calalog.csv/content
+mmfirst1,mmfirst1.txt,180459,329575003369e28150d1bf2111c9ee28879f6a06832657de08f79ead805ddd75,329575003369e28150d1bf2111c9ee28879f6a06832657de08f79ead805ddd75,https://content.cld.iop.org/journals/0004-637X/996/1/82/revision1/apjae0c0ft1_mrt.txt
+mmfirst2,mmfirst2.txt,104511,79bb0a42db986aa548e212461ed8fbe20716ef5e337287b3493e32dc00543d0b,79bb0a42db986aa548e212461ed8fbe20716ef5e337287b3493e32dc00543d0b,https://content.cld.iop.org/journals/0004-637X/996/1/82/revision1/apjae0c0ft2_mrt.txt
+revised25,revised25.txt,376071,683a8dcd2657be09994c4fdeb8ae4aa9574d032733717888185a1e400dfaffe4,683a8dcd2657be09994c4fdeb8ae4aa9574d032733717888185a1e400dfaffe4,https://content.cld.iop.org/journals/0004-637X/1006/1/112/revision1/apjae82f4t1_mrt.txt
+bKplr21,bKplr21.tsv,106731,0f63e3b3e97e694031726bcd640e7b54adc138acea84046b66317ede9af5e959,88fc5a828785cb5f9eae4f5fe1b5a29c371a05144fe647d372ed26743635d9cc,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F256%2F11%2Ftable4&-out.all=1&-out.max=600

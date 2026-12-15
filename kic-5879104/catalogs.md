@@ -107,6 +107,27 @@ The 0.16° search turned up VSX 529844 at 572.48 arcseconds. [McQuillan, Mazeh &
 
 At the 11 predicted centers in Kepler quarters 2 and 14, we fit the same signed templates and local linear baselines to the standard and pipeline-corrected aperture flux of KIC 5962714. We required five samples beyond one template width on each side, at least five overlapping the template and at least 70% of the expected template area. One event had just three samples on the right and was excluded. The largest loss in ten usable windows was 0.043% in the standard aperture and 0.031% in the corrected aperture, far smaller than either of the two eclipses at the faint star. The [individual measurements](data/rotation-windows.csv) and [FITS check](tess_fits.py) include the skipped window. This is a separate star with a reported rotation period. We found no earlier identification of these two eclipses in that entry.
 
+## Testing original and corrected binary catalogs
+
+We repeated the identification for both KIC 5879104 and nearby KIC 5879114 with the machine-readable tables listed below. We found no direct identifier match or position within one arcminute of either source. For each table with periods, we also checked entries within one degree for the 39.794352362-day clock and its integer multiples and divisors through eight. We used a 0.2% relative tolerance and found no matches. An approximate period match would trigger further work on the timings and position.
+
+| Table | Entries | Closest to KIC 5879104 | Closest to KIC 5879114 |
+| --- | ---: | ---: | ---: |
+| [Liu et al., original](https://doi.org/10.3847/1538-4365/ae6eee) | 20,196 | 455″ | 448″ |
+| [Liu et al., correction](https://doi.org/10.3847/1538-4365/aebf96) | 18,290 | 853″ | 865″ |
+| [Oddo et al., original](https://doi.org/10.3847/1538-4357/ae0c0f) | 1,292 | 8,890″ | 8,883″ |
+| [Oddo et al., correction](https://doi.org/10.3847/1538-4357/ae82f4) | 1,291 | 8,890″ | 8,883″ |
+| [Spectroscopic systems](https://zenodo.org/records/23944330) | 280 | 2,934″ | 2,923″ |
+| [Bienias et al., Kepler short-period binaries](https://vizier.cfa.harvard.edu/cgi-bin/VizieR-3?-source=J%2FApJS%2F256%2F11%2Ftable4) | 547 | 719″ | 721″ |
+
+These checks overlap substantially. **Do not add the row counts.** We compared both versions of each revised catalog so a removed entry could still be recognized. The Liu revision drops 1,906 identifiers and changes 316 periods and 312 epochs among entries present in both versions. In the original Oddo tables, TIC 354051137 appears twice with the same timing. We matched periods to the revised positions by TIC identifier. Treat the original positions as historical only. We also checked the 345 component rows associated with the spectroscopic compilation by identifier and position. They supply no additional orbital periods. The Bienias search included 684 populated Gaia candidate fields as well as KIC IDs and catalog positions.
+
+[Exact source versions](data/period-sources.csv) · [Results for each star](data/period-matches.csv) · [Reproduction code](prior_tables.py)
+
+Run `python prior_tables.py --download --output comparison.csv`, or replace `--download` with `--directory path/to/files` and use the filenames in the source list. The standard-library reader checks the downloaded table digests. For VizieR it removes comment lines, blank lines and trailing whitespace before comparing the hash, since the server changes the header. Compare the result to the bundled table. Failure to retrieve the same inputs leaves that comparison unresolved.
+
+We also searched the literature and the public web under both KICs, both TICs, the Gaia IDs and the 2MASS, ATLAS and ZTF designations above. The searches included the rounded period and nearby multiples and divisors. The earlier variability flag and alert classifications remain relevant. We found no independent public report of this paired eclipse clock in those searches.
+
 ## What this check can establish
 
 The [query log](data/catalog-checks.csv) records successful checks and unsuccessful requests separately. Rows marked unavailable contributed no negative evidence. Examples include the direct VSX API, several SIMBAD requests and early queries of the Gaia DR4 variability summary. A subsequent direct query of that summary succeeded. The VSX mirror, SIMBAD coordinate and bibliography routes, and both Gaia eclipsing-binary queries did return usable data. An earlier malformed ASAS-SN query was discarded and replaced with the validated queries above. Two supplemental VizieR queries returned errors, two returned HTTP 404, one table was unavailable and one request selected a gravitational-lens catalog in error. All six are excluded. Dynamic web pages and archive timestamps can change response hashes.
