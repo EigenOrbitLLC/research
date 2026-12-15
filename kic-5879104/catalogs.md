@@ -70,7 +70,7 @@ The [Gaia DR4 catalog](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_
 | [GCVS and NSV](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/gcvs) | No match within 180 arcseconds. |
 | [ASAS-SN variables](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=II/366/catv2021) | No row within 180 arcseconds. We verified the table name, ran a second rectangular query and expanded to 1,200 arcseconds. The closest of 17 records was 393.69 arcseconds away. |
 
-The Gaia, VSX and wide ASAS-SN records with periods were checked within 0.1% of the fitted period, half, double, one-third and triple that value, plus 8.49460 and 31.29975 days. No matching period was found in those sets. We also searched the literature and public web using identifiers, coordinates, period variants and names of the surrounding stars. Exact-string searches can miss tables and unpublished material.
+The Gaia and wide ASAS-SN records and the VSX entries within 210 arcseconds with periods were checked within 0.1% of the fitted period, half, double, one-third and triple that value, plus 8.49460 and 31.29975 days. No matching period was found in those sets. A wider VSX comparison later found a similar rotation period at 572.48 arcseconds, discussed below. We also searched the literature and public web using identifiers, coordinates, period variants and names of the surrounding stars. Exact-string searches can miss tables and unpublished material.
 
 ## Looking beyond the main binary catalogs
 
@@ -85,6 +85,27 @@ We searched another set of tables using the same position and a 192 arcsecond ra
 ## A near match elsewhere in the Kepler field
 
 We also compared both eclipse times with the periods and epochs in three full-field tables. We tested equal periods and integer multiples and divisions through eight. Two warnings led to the same binary, KIC 5286786, 1.89° away. Every fourth cycle falls near the deep minimum. The other three would put deep eclipses on ordinary starlight. The [timing comparison and 46-window test](timing-audit.md) include the alternative period, Kepler and ZTF measurements, the two excluded catalog epochs and reproducible code.
+
+## A wider search after the TESS check
+
+We repeated the comparison by position and source ID after [testing the Kepler orbit with TESS](tess.md). The [additional query log](data/tess-catalogs.csv) gives the requests, hashes, exclusions and controls for this step. The two identifiers were TIC 137759612 and TIC 137759599, or their corresponding Gaia IDs. We tested the measured period, half and twice that period with a relative tolerance of 0.1%. We examined positions within 0.16° of KIC 5879104 separately from similar periods elsewhere.
+
+| Source | Coverage and result on 15 December 2026 |
+|---|---|
+| [NASA Exoplanet Archive TOI](https://exoplanetarchive.ipac.caltech.edu/docs/API_TOI_columns.html) | 8,183 entries for 7,841 distinct TIC IDs. Neither target. Four close periods elsewhere. The one nearby entry is TOI 4446.01 at 0.12163° with a 2.45524-day period. 109 entries lack periods. |
+| [ExoFOP community list](https://exofop.ipac.caltech.edu/tess/json/ctois.csv) | 5,139 entries for 4,936 TIC IDs. Neither target. The closest is 1.396° away. The only close period is 38.45° away. There are 869 blank and 67 zero periods. The list rounds periods. |
+| [HEASARC mirror of AAVSO VSX](https://heasarc.gsfc.nasa.gov/W3Browse/all/aavsovsx.html) | All 58 entries returned in the wider cone, with 13 missing periods. No direct match to either star. The nearest variable has a 3.42232-day period. There is one wider-field half-period warning, investigated below. This mirror uses the same underlying list as the narrower VizieR search. Its published update date was 18 October 2026. |
+| [Russell, AS-049](https://doi.org/10.5281/zenodo.25089233) | Neither Gaia identifier occurs among the 179 distinct IDs in [table 7](https://github.com/slopdealer/space-dealer-dr4-grey-occultation-giant-and-long-period-ebs/blob/main/tables/table7_prior_art_per_star.csv). This includes all 105 entries in table 2 and all 19 corrections in table 3. |
+
+The TOI count agreed with a separate total query. A rectangular query reproduced the nearby TOI. The community list agreed in ID and position for four rows retrieved through three individual queries. Another example ID returned only a header and was excluded. The first HEASARC requests in CSV were rejected and we used the successful VOTable responses with an independent count. The TOI and community lists can overlap.
+
+[AS-049](https://slopdealer.com/research/papers/as-049/) describes a broader audit of 3,013 candidates. We could compare the 179 published per-star IDs. Table 7 has no coordinates. We also checked the positions and periods in tables 2 and 3. Their nearest entries are 2.978° and 3.875° away. A listed 19.898308-day period at 4.893° was revised to 23.725645 days there. One table 2 period is blank. We cannot exclude an unlisted target in the broader audit.
+
+### KIC 5962714 has a similar rotation period
+
+The 0.16° search turned up VSX 529844 at 572.48 arcseconds. [McQuillan, Mazeh & Aigrain (2014)](https://arxiv.org/abs/1402.5694) give **19.887 ± 0.064 days** for stellar rotation in [table 1, record 13746](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/211/24/table1). That range includes half our period. The VSX entry lists no eclipse epoch. We used sky position and the light curves to distinguish the two.
+
+At the 11 predicted centers in Kepler quarters 2 and 14, we fit the same signed templates and local linear baselines to the standard and pipeline-corrected aperture flux of KIC 5962714. We required five samples beyond one template width on each side, at least five overlapping the template and at least 70% of the expected template area. One event had just three samples on the right and was excluded. The largest loss in ten usable windows was 0.043% in the standard aperture and 0.031% in the corrected aperture, far smaller than either of the two eclipses at the faint star. The [individual measurements](data/rotation-windows.csv) and [FITS check](tess_fits.py) include the skipped window. This is a separate star with a reported rotation period. We found no earlier identification of these two eclipses in that entry.
 
 ## What this check can establish
 

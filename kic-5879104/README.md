@@ -12,6 +12,12 @@ The light drops by about 21%, returns to normal, and drops by about 11% just 8.4
 
 [All 24 timings](data/events.csv) · [455 measurements](data/photometry.csv) · [Pixel and ground tests](methods.md) · [Prior reports](catalogs.md) · [Run the analysis](#run-the-analysis)
 
+## Could Kepler predict what TESS saw years later?
+
+Yes. The same clock predicted **six more eclipses** in TESS images we had yet to inspect. All six showed a dip among the strongest tenth of the times tested in their sector. Four previously seen events also passed. The ranking windows overlap, so they do not give a discovery probability. The two stars are less than one TESS pixel apart.
+
+[See all ten TESS tests](tess.md) · [Recheck the catalog matches](catalogs.md#a-wider-search-after-the-tess-check) · [Find future eclipses through 2027](tess.md#observing-dates)
+
 ## Which star dimmed?
 
 The brighter star in these Kepler images is a red giant. [Gaia puts the two stars 12.69 arcseconds apart](catalogs.md#positions-at-the-same-epoch). We checked which star lost light using the original detector pixels and a separate ground-based survey.
@@ -57,9 +63,12 @@ Use Python 3.10 or later and NumPy. The reference run used Python 3.12 and NumPy
 python -m pip install numpy
 python reproduce.py
 python ground.py
+python tess.py
+python tess_response.py
+python observe.py
 ```
 
-These checks use only the bundled measurements. The ground script tests the fixed phases against 3,752 ZTF measurements. The Kepler script uses 455 observations. It evaluates both models and fits a time offset to each later event. The following options independently re-estimate the orbits and regenerate the figure.
+These checks use only the bundled measurements. The [TESS guide](tess.md#reproduce-the-checks) covers the image files, calibration and an optional observing-site calculation. The ground script tests the fixed phases against 3,752 ZTF measurements. The Kepler script uses 455 observations. It evaluates both models and fits a time offset to each later event. The following options independently re-estimate the orbits and regenerate the figure.
 
 ```sh
 python reproduce.py --refit
