@@ -18,6 +18,12 @@ Yes. The same clock predicted **six more eclipses** in TESS images we had yet to
 
 [See all ten TESS tests](tess.md) · [Recheck the catalog matches](catalogs.md#a-wider-search-after-the-tess-check) · [Find future eclipses through 2027](tess.md#observing-dates)
 
+## What did Gaia see during the shallower eclipse?
+
+The Kepler orbit placed a single Gaia visit in eclipse out of 85. At that moment the early Kepler fit predicted a **3.06%** loss. Gaia measured **3.33%** in G. That visit was the faintest even after we excluded flagged readings and recalculated each detector’s baseline. The stricter estimate was **2.59%**. All nine detector readings came from the same visit on 3 December 2014.
+
+[Compare the four nearby stars and check the quality flags](gaia.md) · [Reproduce the Gaia test](gaia.md#reproduce-the-measurements)
+
 ## Which star dimmed?
 
 The brighter star in these Kepler images is a red giant. [Gaia puts the two stars 12.69 arcseconds apart](catalogs.md#positions-at-the-same-epoch). We checked which star lost light using the original detector pixels and a separate ground-based survey.
