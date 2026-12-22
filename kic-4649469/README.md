@@ -1,0 +1,38 @@
+# KIC 4649469: checking a planet candidate first logged by Adam Betka
+
+Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey) logged this signal first, at 4.574934 days, and held it for further review because the evidence for its source was incomplete ([signal table](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/d36adb6c6bd1df79271bbae7becd2c9b5100b01c/results/kbonus-20261010/compact-signals.csv.gz)). The detection credit is his.
+
+Our own search recovered the same period. We then ran separate checks on the public data. They support a real, repeating transit at this position. **It remains a planet candidate. We have not measured a mass.** This AI-assisted analysis has not been peer reviewed.
+
+## What we checked
+
+| Check | Result |
+| --- | --- |
+| Repetition | A drop in all 132 measured transits, across 9 Kepler quarters. Mean depth 1.066 ± 0.006 percent |
+| Alternating depths | Odd 1.061 ± 0.008 percent, even 1.071 ± 0.009 percent. No significant difference |
+| Second eclipse halfway | 0.0009 ± 0.0042 percent. None seen |
+| Kepler pixels | Brightness at the target falls in 246 of 279 transits over 18 quarters. None of 47 shifted timings gave as strong a signal |
+| Position in the pixels | Median offset about 0.3 arcseconds, with an uncertainty near 0.4 by 0.6 arcseconds |
+
+## Two stars, not one
+
+Gaia DR4 separates the source into two stars of similar brightness (G = 16.28 and 16.52), 0.24 arcseconds apart. Kepler blends them. The second star dilutes the transit, so the true drop is about twice what Kepler shows.
+
+| If the transit is on | Radius ratio | Implied stellar density | Object radius for a star the size of the Sun |
+| --- | --- | --- | --- |
+| Gaia DR4 2101092164353499392 | 0.130 | 1.3 times the Sun | about 1.3 Jupiter radii |
+| Gaia DR4 2101092164353499520 | 0.146 | 1.4 times the Sun | about 1.5 Jupiter radii |
+
+These are best-fit values for a circular orbit with assumed limb darkening. We have not calculated full uncertainties. The densities suit Sun-like stars, but we have not measured either star's radius. Kepler's pixels cannot tell us which star is involved.
+
+## What it could still be
+
+An object of this size could be a giant planet, a brown dwarf or a very small star. All three can have similar radii. A mass from radial velocities would separate them. Sharp imaging during a transit could show which star dims.
+
+The two stars have similar motions but not identical ones, so we do not claim they orbit each other.
+
+The signal is not among the seven background candidates in [Bienias and Szabó (2025)](https://arxiv.org/abs/2501.09152). We found no entry for this star in the NASA Exoplanet Archive's KOI table. If you know an earlier report, please write to hello@eigenorbit.ai.
+
+## Reproduce
+
+Data: the [Kepler Bonus light curve](https://archive.stsci.edu/hlsp/kbonus-bkg) for KIC 4649469 and the long-cadence target pixel files of its parent target, KIC 4649476. The scripts need NumPy and Astropy. `light_curve.py DATA_DIR` measures the transits, `pixels.py TPF_DIR 464` tests the pixels, and `size.py DATA_DIR` fits the shape. Save the light curve as `004649469.fits` and Betka's table as `betka.gz` in DATA_DIR.

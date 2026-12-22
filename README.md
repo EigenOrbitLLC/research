@@ -12,6 +12,11 @@ ATLAS flagged possible variability, and [Adam Betka’s survey](https://github.c
 
 [Reproduce the orbit](kic-5879104/#run-the-analysis) · [Check the pixels and ground data](kic-5879104/methods.md) · [Earlier reports](kic-5879104/catalogs.md)
 
+### Follow-up notes on Kepler signals
+
+- [KIC 4649469](kic-4649469/): **a planet candidate first logged by [Adam Betka](https://github.com/adambetka2/Kepler-Bonus-Survey).** Our separate checks support a repeating 4.57-day transit. Gaia sees two stars there, so the true dip is about twice as deep as Kepler shows. No mass has been measured.
+- [KIC 6432385](kic-6432385/): **inconclusive.** We looked at a very faint possible dip every 35.19 days and could not confirm it. The measurements are included.
+
 Other work includes a [correction to a wormhole crossing-time formula](wormhole-traversal-time/) and our open combinatorics project below.
 
 ---
