@@ -4,6 +4,8 @@
 
 This AI-assisted analysis has not been peer reviewed.
 
+[Read it on eigenorbit.ai](https://eigenorbit.ai/research/kic-6432385/)
+
 ## For and against
 
 | Test | Result | Points toward |

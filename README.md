@@ -1,5 +1,7 @@
 # EigenOrbit Research
 
+Research by [EigenOrbit LLC](https://eigenorbit.ai/), an independent Texas software company. [Read the notes on our website](https://eigenorbit.ai/research/).
+
 ### [An uneven pair of eclipses in KIC 5879104](kic-5879104/)
 
 **15 December 2026** · Kepler recorded a deep eclipse and a shallower one just 8.49 days later. The next deep eclipse took another 31.30 days to arrive. Our fit to 24 eclipses suggests two stars in an eccentric 39.794-day orbit. Later observations from the Zwicky Transient Facility agree with the timing.

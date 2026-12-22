@@ -4,7 +4,7 @@ Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Be
 
 Our own search recovered the same period, and we followed it up. **We think it is a good planet candidate, and we are putting it forward as one.** We know of no earlier report that does. It is not a confirmed planet: we have not measured a mass. This AI-assisted analysis has not been peer reviewed.
 
-[Zenodo archive · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036)
+[Zenodo archive · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036) · [Read it on eigenorbit.ai](https://eigenorbit.ai/research/kic-4649469/)
 
 ## What we added
 
