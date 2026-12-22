@@ -39,6 +39,10 @@ for fld in('FLUX','PSF_FLAT_FLUX','SAP_FLUX'):
     (t,y,q),_=load('004649469',fld); a,f,qq=flat(t,y,q,P,E,w)
     r=ev(a,f,P,E,w); od=r[r[:,0]%2==1]; e=r[r[:,0]%2==0]; print(fld,'primary',s(r),'odd',s(od),'even',s(e),'half-phase',s(ev(a,f,P,E,w,.5)))
     if fld=='FLUX':
+        if len(sys.argv)>2:
+            with open(sys.argv[2],'w',newline='\n') as o:
+                o.write('transit,quarter,mid_time_bkjd,depth_ppm\n')
+                for m,d in r: o.write(f'{int(m)},{qq[np.argmin(abs(a-(m*P+E)))]},{m*P+E:.5f},{1e6*d:.1f}\n')
         sc=[(o,)+s(ev(a,f,P,E,w,o))[2:] for o in np.arange(.05,.96,.03)]; print('deepest other phase',max(sc,key=lambda v:v[1]/v[2]))
         n=(r[:,0]*P+E); print('per quarter',[(int(k),round(1e6*r[np.array([qq[np.argmin(abs(a-c))]==k for c in n]),1].mean())) for k in np.unique(qq) if any(qq[np.argmin(abs(a-c))]==k for c in n)])
         ph=((a-E+P/2)%P-P/2)*24; bins=np.arange(-4,4.01,.5); print('shape ppm',[(round(l+.25,2),round(1e6*(np.mean(f[(ph>=l)&(ph<l+.5)])-1))) for l in bins[:-1]])

@@ -14,7 +14,7 @@ ATLAS flagged possible variability, and [Adam Betka’s survey](https://github.c
 
 ### Follow-up notes on Kepler signals
 
-- [KIC 4649469](kic-4649469/): **a planet candidate.** [Adam Betka's survey](https://github.com/adambetka2/Kepler-Bonus-Survey) saw the 4.57-day signal first and left it unresolved. We followed it up and are putting it forward as a candidate. Gaia sees two stars there, so the true dip is about twice as deep as Kepler shows. No mass has been measured.
+- [KIC 4649469](kic-4649469/): **a planet candidate.** [Adam Betka's survey](https://github.com/adambetka2/Kepler-Bonus-Survey) saw the 4.57-day signal first and left it unresolved. We followed it up and are putting it forward as a candidate. Gaia sees two stars there, so the true dip is about twice as deep as Kepler shows. No mass has been measured. [Zenodo archive · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036).
 - [KIC 6432385](kic-6432385/): **inconclusive.** We looked at a very faint possible dip every 35.19 days and could not confirm it. The measurements are included.
 
 Other work includes a [correction to a wormhole crossing-time formula](wormhole-traversal-time/) and our open combinatorics project below.

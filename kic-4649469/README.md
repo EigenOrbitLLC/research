@@ -4,6 +4,8 @@ Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Be
 
 Our own search recovered the same period, and we followed it up. **We think it is a good planet candidate, and we are putting it forward as one.** We know of no earlier report that does. It is not a confirmed planet: we have not measured a mass. This AI-assisted analysis has not been peer reviewed.
 
+[Zenodo archive · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036)
+
 ## What we added
 
 - **Where the dip comes from.** We tested the Kepler pixels, the step the survey left incomplete. The dip is at this position.
@@ -43,4 +45,14 @@ The signal is not among the seven background candidates in [Bienias and Szabó (
 
 ## Reproduce
 
-Data: the [Kepler Bonus light curve](https://archive.stsci.edu/hlsp/kbonus-bkg) for KIC 4649469 and the long-cadence target pixel files of its parent target, KIC 4649476. The scripts need NumPy and Astropy. `light_curve.py DATA_DIR` measures the transits, `pixels.py TPF_DIR 464` tests the pixels, and `size.py DATA_DIR` fits the shape. Save the light curve as `004649469.fits` and Betka's table as `betka.gz` in DATA_DIR.
+Data: the [Kepler Bonus light curve](https://archive.stsci.edu/hlsp/kbonus-bkg) for KIC 4649469 and the long-cadence target pixel files of its parent target, KIC 4649476. The scripts need NumPy and Astropy. [`transits.csv`](transits.csv) lists the depth of each of the 132 transits. `light_curve.py DATA_DIR transits.csv` measures them, `pixels.py TPF_DIR 464` tests the pixels, and `size.py DATA_DIR` fits the shape. Save the light curve as `004649469.fits` and Betka's table as `betka.gz` in DATA_DIR.
+
+## Sources and acknowledgments
+
+The first detection is from [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey).
+
+Kepler data came from MAST at the Space Telescope Science Institute. The NASA Science Mission Directorate funded US institutions for the Kepler mission. The Association of Universities for Research in Astronomy operates STScI under NASA contract NAS5–26555. We used the [Kepler Bonus background data product](https://doi.org/10.17909/7jbr-w430) by Jorge Martinez-Palomera, Christina Hedges and Jessie Dotson. See the [data paper](https://arxiv.org/abs/2310.17733).
+
+This work uses data from [ESA's Gaia mission](https://www.cosmos.esa.int/gaia), processed by the [Gaia Data Processing and Analysis Consortium](https://www.cosmos.esa.int/web/gaia/dpac/consortium). National institutions, especially those participating in the Gaia Multilateral Agreement, fund DPAC. See the Gaia Collaboration papers on the [mission](https://arxiv.org/abs/1609.04153) and [DR4](https://arxiv.org/abs/2612.06191).
+
+Code is MIT-licensed. Our text and data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Third-party data keep their own terms.
