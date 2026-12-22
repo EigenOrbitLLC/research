@@ -28,6 +28,21 @@ We matched the alert times to unique red exposures in [ZTF DR24](https://irsa.ip
 
 [Check the alert identification](alert_check.py) with `python alert_check.py --download`. The [eight-source log](data/alert-checks.csv) includes a Fink control field and the DR24 query. The script stops if response bytes have changed. A change may reflect an updated archive or a different ordering. See the script for the offline option.
 
+## The earlier Kepler Bonus planet search
+
+Adam Betka’s [Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey) searched for transits. The [v1 signal table](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/38edf29a221a4732ebb2dcc8e99a4bbd305ca22b/results/kbonus-20261010/compact-signals.csv.gz) was public by 30 November 2026. Our [first GitHub report](https://github.com/EigenOrbitLLC/research/commit/cb44419530cb861d3e0e5a00dc50d1f553b21399) appeared on 15 December 2026 and the [Zenodo archive](https://doi.org/10.5281/zenodo.25443579) followed on 21 December. The earlier survey is evidence for a signal in this field. Its automated planet search dismissed the periodic entries below. We worked independently. The survey first appears in our search records on 20 December, five days after our report.
+
+| Light curve | Gaia DR3 | CSV rows including header | Earlier result |
+| --- | --- | --- | --- |
+| KIC 5879104 | 2053560723360107264 | 13047, 97323, 98156 | 13.264593, 13.264794, 13.264734 days. The planet search rejected the transit shape. |
+| KIC 5879104 | 2053560723360107264 | 13048 | A separate held event without a period. |
+| KIC 5879107 | 2053560723360108672 | 13049 | 39.792689525 days. The automatic [orbital test](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/38edf29a221a4732ebb2dcc8e99a4bbd305ca22b/pipeline/vetting/vetting_triage.py#L200-L250) returned EB_LIKE_ORBITAL_EVIDENCE. |
+| Nearby Gaia source | 2053560723355830400 | 98152 | 13.264859 days. The planet search rejected the transit shape. |
+
+KIC 5879107 lies about 6.7 arcseconds away. Its reported period is within 2.4 minutes of our 39.79435-day fit. The short periods are close to one third of that fit. The earlier table gives no individual eclipse epochs for these entries, so the overlap is likely but cannot be proved from the table alone. A rejected planet candidate can still be evidence of stellar eclipses.
+
+Our [24 difference images](images.md) favor KIC 5879104 among the catalog positions tested. We measured the two intervals, 8.4946 and 31.2998 days, and fitted an eccentricity near 0.48. This AI-assisted candidate interpretation has not been peer reviewed. A closer blend remains possible. We found no earlier public account combining those measurements with this source assignment in the records checked through 21 December 2026. To our knowledge, ours is the first public report to identify KIC 5879104 as the likely source of both eclipses and to describe the pair as an eccentric binary.
+
 ## Names and positions
 
 | Identifier | Value |
@@ -134,4 +149,4 @@ The [query log](data/catalog-checks.csv) records successful checks and unsuccess
 
 Two additional searches remain open. We could not check the object-level period results of [ZVAR DR1](https://arxiv.org/abs/2611.16166) through its authenticated [archive interface](https://api.zvar.caltech.edu/imdiff/docs). The [catsHTM distribution](https://euler1.weizmann.ac.il/catsHTM/) for the [earlier ZTF variability survey](https://arxiv.org/abs/2007.01537) was also unavailable to us. We count neither archive as a negative match. The [Gaia detector check](gaia.md) adds a test of the proposed timing. It cannot establish who first found the orbit.
 
-An earlier observation may still be indexed elsewhere, attached to a different source, listed at another harmonic, or shared only within an observing group. **We make no claim of priority.** Please send a citation or identifying ephemeris through the [research repository](https://github.com/EigenOrbitLLC/research) or to hello@eigenorbit.ai.
+An earlier observation may still be indexed elsewhere, attached to a different source, listed at another harmonic, or shared only within an observing group. **Our statement of being first covers only the records listed here.** Please send a citation or identifying ephemeris through the [research repository](https://github.com/EigenOrbitLLC/research) or to hello@eigenorbit.ai.

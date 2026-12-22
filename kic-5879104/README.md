@@ -4,6 +4,10 @@
 
 An archival candidate for an eccentric eclipsing binary in the Kepler field. This research note describes an AI-assisted analysis and has not undergone peer review.
 
+**Cite the archived analysis.** [KIC 5879104: An eccentric eclipsing-binary candidate with a 39.794-day period](https://doi.org/10.5281/zenodo.25443579), v1.0.0, Zenodo, 21 December 2026. DOI [10.5281/zenodo.25443579](https://doi.org/10.5281/zenodo.25443579).
+
+**Earlier detections.** [Adam Betka’s planet search](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/38edf29a221a4732ebb2dcc8e99a4bbd305ca22b/results/kbonus-20261010/compact-signals.csv.gz) logged a near-third period at KIC 5879104 and a 39.79269-day signal at nearby KIC 5879107 before our report. Its automated checks dismissed both as planet candidates, the second because it looked like an eclipsing binary. We found the eclipses independently and learned of these entries after publishing. We traced both eclipse sequences to KIC 5879104 as the likely source, measured the unequal spacing and fitted a candidate eccentric orbit. [Survey entries and limitations](catalogs.md#the-earlier-kepler-bonus-planet-search). To our knowledge, ours is the first public report to identify KIC 5879104 as the likely source of both eclipses and to describe the pair as an eccentric binary.
+
 The light drops by about 21%, returns to normal, and drops by about 11% just 8.49 days later. Then the star stays bright for another 31.30 days. The pattern repeats. Two stars passing in front of each other at different points in an elongated orbit explain both the unequal spacing and the different eclipse durations.
 
 ![Time between eclipses, measured light curves, and all 12 later timing residuals for KIC 5879104](eclipses.svg)
@@ -53,7 +57,7 @@ ZTF also issued alerts for this star as **ZTF22abbmgvg**. Three exposures from 2
 
 A second binary has a period close to one quarter of ours. If the deep eclipse repeated exactly every quarter of our orbit, Kepler would have caught 46 more. [None of those 46 windows showed a drop above 0.10%](timing-audit.md). Keeping the other binary’s own period and timing gives 47 extra windows, all with losses below 0.14%.
 
-We found no earlier report of this 39.794-day eclipse pair in the [records we checked](catalogs.md), including [both versions of two revised catalogs](catalogs.md#testing-original-and-corrected-binary-catalogs). Our contribution is a testable orbital interpretation of publicly available light. We make **no claim of first discovery**. If you know an earlier ephemeris or identification, please send the reference to hello@eigenorbit.ai.
+Earlier surveys recorded [variability and related periods](catalogs.md) in this field. In the records we checked, including [both versions of two revised catalogs](catalogs.md#testing-original-and-corrected-binary-catalogs), we found no earlier report of this 39.794-day eclipse pair at KIC 5879104. Our contribution is the source identification and a testable orbital interpretation of publicly available light. If you know an earlier ephemeris or identification, please send the reference to hello@eigenorbit.ai.
 
 ## Best-fitting orbit
 

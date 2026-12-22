@@ -6,7 +6,9 @@
 
 [![Measured Kepler eclipses and later timing residuals](kic-5879104/eclipses.svg)](kic-5879104/)
 
-ATLAS had already flagged possible variability. We found no earlier report of this eclipse pair in the records we checked. This is a candidate interpretation with no claim of priority.
+ATLAS flagged possible variability, and [Adam Betka’s survey](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/38edf29a221a4732ebb2dcc8e99a4bbd305ca22b/results/kbonus-20261010/compact-signals.csv.gz) logged a related signal at nearby KIC 5879107, which its automated planet search dismissed as binary-like. We found the eclipses independently. Our [24 eclipse images](kic-5879104/images.md) favor KIC 5879104 as the source of both dips. We measured the unequal intervals and fitted a candidate eccentric orbit. To our knowledge, ours is the first public report to identify KIC 5879104 as the likely source of both eclipses and to describe the pair as an eccentric binary. It remains a candidate. This AI-assisted analysis has not been peer reviewed.
+
+[Zenodo archive · DOI 10.5281/zenodo.25443579](https://doi.org/10.5281/zenodo.25443579) · [Earlier survey detections](kic-5879104/catalogs.md#the-earlier-kepler-bonus-planet-search)
 
 [Reproduce the orbit](kic-5879104/#run-the-analysis) · [Check the pixels and ground data](kic-5879104/methods.md) · [Earlier reports](kic-5879104/catalogs.md)
 
