@@ -1,8 +1,16 @@
-# KIC 4649469: checking a planet candidate first logged by Adam Betka
+# KIC 4649469: a planet candidate from a signal first seen by Adam Betka
 
-Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey) logged this signal first, at 4.574934 days, and held it for further review because the evidence for its source was incomplete ([signal table](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/d36adb6c6bd1df79271bbae7becd2c9b5100b01c/results/kbonus-20261010/compact-signals.csv.gz)). The detection credit is his.
+Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey) saw this signal first, at 4.574934 days. Its automated checks left the signal unresolved ("held") because the evidence for which star it came from was incomplete ([signal table](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/f9fb924e0572e49466d40490447eb6adcb30670a/results/kbonus-20261010/compact-signals.csv.gz)). The survey did not reject it, and did not list it as a planet candidate. Credit for the first detection is Betka's.
 
-Our own search recovered the same period. We then ran separate checks on the public data. They support a real, repeating transit at this position. **It remains a planet candidate. We have not measured a mass.** This AI-assisted analysis has not been peer reviewed.
+Our own search recovered the same period, and we followed it up. **We think it is a good planet candidate, and we are putting it forward as one.** We know of no earlier report that does. It is not a confirmed planet: we have not measured a mass. This AI-assisted analysis has not been peer reviewed.
+
+## What we added
+
+- **Where the dip comes from.** We tested the Kepler pixels, the step the survey left incomplete. The dip is at this position.
+- **Two stars, not one.** Gaia DR4 splits the source in two, so the true dip is about twice as deep as Kepler shows.
+- **A size.** We fitted the transit shape with the second star's light included.
+
+The survey also checks transit shape and orbit, so our light-curve tests are an independent repeat of that kind of check.
 
 ## What we checked
 
