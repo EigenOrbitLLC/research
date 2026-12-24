@@ -4,6 +4,8 @@ Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Be
 
 Our own search recovered the same period, and we followed it up. **We think it is a good planet candidate, and we are putting it forward as one.** We know of no earlier report that does. It is not a confirmed planet: we have not measured a mass. This AI-assisted analysis has not been peer reviewed.
 
+**Update, 24 December 2026.** Adam Betka released [version 3 of the survey](https://github.com/adambetka2/kepler-bonus) on 23 December. In it, the signal passes the transit tests in both kinds of light curve. The survey still does not list it as a candidate. It places the dip about 0.8 arcseconds from the star's position in the Gaia catalog, a little past its limit of three sigma, though no other cataloged star fits better. Our own pixel test found about 0.3 arcseconds, with an uncertainty near 0.5. We have not explained the difference, so where the dip comes from is less certain than this note first said.
+
 [Zenodo archive · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036) · [Read it on eigenorbit.ai](https://eigenorbit.ai/research/kic-4649469/)
 
 ## What we added
