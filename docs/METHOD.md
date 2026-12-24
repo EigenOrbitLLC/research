@@ -1,6 +1,6 @@
 # Extending eight no-three-in-line sequences: method, checks and references
 
-EigenOrbit Research, November 2026. This is the full write-up behind [`../README.md`](../README.md).
+EigenOrbit Research, November 2026. This is the full write-up behind [`../oeis/README.md`](../oeis/README.md).
 
 ## 1. The problem
 

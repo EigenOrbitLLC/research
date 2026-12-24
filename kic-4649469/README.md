@@ -47,6 +47,14 @@ The signal is not among the seven background candidates in [Bienias and Szabó (
 
 Data: the [Kepler Bonus light curve](https://archive.stsci.edu/hlsp/kbonus-bkg) for KIC 4649469 and the long-cadence target pixel files of its parent target, KIC 4649476. The scripts need NumPy and Astropy. [`transits.csv`](transits.csv) lists the depth of each of the 132 transits. `light_curve.py DATA_DIR transits.csv` measures them, `pixels.py TPF_DIR 464` tests the pixels, and `size.py DATA_DIR` fits the shape. Save the light curve as `004649469.fits` and Betka's table as `betka.gz` in DATA_DIR.
 
+## How to cite
+
+Kaphle, A., & EigenOrbit LLC (2026). *KIC 4649469: A transiting planet candidate with a 4.575-day period*. Zenodo. https://doi.org/10.5281/zenodo.25512036
+
+The signal was first seen by Adam Betka, so please also cite:
+
+Betka, A. 2026, *Finding and statistically validating exoplanets in Kepler Bonus*, https://adambetka.com/finding-and-statistically-validating-exoplanets-in-kepler-bonus/, code: https://github.com/adambetka2/kepler-bonus
+
 ## Sources and acknowledgments
 
 The first detection is from [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey).

@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use one of the star or planet candidates, please cite its Zenodo record (see references). For anything else, please cite this repository."
+type: dataset
+title: "EigenOrbit Research: data and code"
+abstract: "Star and planet candidates from Kepler data, 638 new terms for eight OEIS sequences, and a correction to the crossing-time formulas of a wormhole paper, with the data and code to check them."
+authors:
+  - family-names: Kaphle
+    given-names: Aaron
+    affiliation: "EigenOrbit LLC"
+  - name: "EigenOrbit LLC"
+    website: "https://eigenorbit.ai/"
+    email: hello@eigenorbit.ai
+date-released: 2026-12-24
+url: "https://eigenorbit.ai/research/"
+repository-code: "https://github.com/EigenOrbitLLC/research"
+license:
+  - MIT
+  - CC-BY-SA-4.0
+keywords:
+  - Kepler
+  - exoplanet candidate
+  - eclipsing binary
+  - OEIS
+  - no-three-in-line
+  - Lean
+references:
+  - type: data
+    title: "KIC 4649469: A transiting planet candidate with a 4.575-day period"
+    authors:
+      - family-names: Kaphle
+        given-names: Aaron
+        affiliation: "EigenOrbit LLC"
+      - name: "EigenOrbit LLC"
+    year: 2026
+    date-released: 2026-12-22
+    doi: 10.5281/zenodo.25512036
+    publisher:
+      name: Zenodo
+  - type: data
+    title: "KIC 5879104: An eccentric eclipsing-binary candidate with a 39.794-day period"
+    authors:
+      - family-names: Kaphle
+        given-names: Aaron
+        affiliation: "EigenOrbit LLC"
+      - name: "EigenOrbit LLC"
+    year: 2026
+    date-released: 2026-12-15
+    doi: 10.5281/zenodo.25443579
+    publisher:
+      name: Zenodo

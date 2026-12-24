@@ -1,10 +1,10 @@
 # KIC 5879104 shows two eclipses in a 39.794-day orbit
 
-**EigenOrbit LLC · Research · 15 December 2026**
+**Aaron Kaphle, EigenOrbit LLC · Research · 15 December 2026**
 
 An archival candidate for an eccentric eclipsing binary in the Kepler field. This research note describes an AI-assisted analysis and has not undergone peer review.
 
-**Cite the archived analysis.** [KIC 5879104: An eccentric eclipsing-binary candidate with a 39.794-day period](https://doi.org/10.5281/zenodo.25443579), v1.0.0, Zenodo, 21 December 2026. DOI [10.5281/zenodo.25443579](https://doi.org/10.5281/zenodo.25443579).
+**How to cite.** Kaphle, A., & EigenOrbit LLC (2026). *KIC 5879104: An eccentric eclipsing-binary candidate with a 39.794-day period*. Zenodo. https://doi.org/10.5281/zenodo.25443579 (v1.0.0, archived 21 December 2026)
 
 **Earlier detections.** [Adam Betka’s planet search](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/38edf29a221a4732ebb2dcc8e99a4bbd305ca22b/results/kbonus-20261010/compact-signals.csv.gz) logged a near-third period at KIC 5879104 and a 39.79269-day signal at nearby KIC 5879107 before our report. Its automated checks dismissed both as planet candidates, the second because it looked like an eclipsing binary. We found the eclipses independently and learned of these entries after publishing. We traced both eclipse sequences to KIC 5879104 as the likely source, measured the unequal spacing and fitted a candidate eccentric orbit. [Survey entries and limitations](catalogs.md#the-earlier-kepler-bonus-planet-search). To our knowledge, ours is the first public report to identify KIC 5879104 as the likely source of both eclipses and to describe the pair as an eccentric binary.
 

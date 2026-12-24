@@ -27,6 +27,10 @@ More precise brightness measurements at the predicted times would help most. The
 
 If you know of an earlier report, or can test this, please write to hello@eigenorbit.ai.
 
+## How to cite
+
+Kaphle, A., & EigenOrbit LLC (2026). *KIC 6432385: an inconclusive follow-up*. EigenOrbit Research. https://github.com/EigenOrbitLLC/research/blob/main/kic-6432385/README.md
+
 ## Data and scripts
 
 - [`windows.csv`](windows.csv) lists the depth of each of the 25 events. Positive means the star got dimmer.

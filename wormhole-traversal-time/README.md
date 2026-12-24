@@ -1,6 +1,6 @@
 # A note on the traversal-time formulas in Mehulić–Prokopec, Phys. Rev. D 114, 105012 (2026)
 
-EigenOrbit LLC · Research · December 2026 · AI-assisted, human-checked
+Aaron Kaphle, EigenOrbit LLC · Research · December 2026 · AI-assisted, human-checked
 
 Paper: H. Mehulić and T. Prokopec, "Quantum backreaction and stability of topological wormholes",
 Phys. Rev. D 114, 105012 (2026), https://doi.org/10.1103/rqr3-6w4j, arXiv:2603.11724.
@@ -90,6 +90,11 @@ the exit at 1.3382, so the crossing takes 0.9904.
   To build it: install Lean with elan, then run `lake build` in [`../lean/`](../lean/) (it fetches Mathlib).
   Lean checks the mathematics from the paper's equations onward. It does not check the physics that leads to those
   equations, and item 4 is plain arithmetic, not checked in Lean.
+
+## How to cite
+Kaphle, A., & EigenOrbit LLC (2026). *A note on the traversal-time formulas in Mehulić–Prokopec, Phys. Rev. D 114, 105012 (2026)*. EigenOrbit Research. https://github.com/EigenOrbitLLC/research/blob/main/wormhole-traversal-time/README.md
+
+Please cite the paper itself for the wormhole and its physics.
 
 ## Built on
 H. Mehulić and T. Prokopec, Phys. Rev. D 114, 105012 (2026), arXiv:2603.11724. Thank you for a clear and interesting
