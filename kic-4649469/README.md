@@ -1,8 +1,8 @@
-# KIC 4649469: a planet candidate from a signal first seen by Adam Betka
+# KIC 4649469: a planet candidate with a 4.575-day orbit
 
-Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey) saw this signal first, at 4.574934 days. Its automated checks left the signal unresolved ("held") because the evidence for which star it came from was incomplete ([signal table](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/f9fb924e0572e49466d40490447eb6adcb30670a/results/kbonus-20261010/compact-signals.csv.gz)). The survey did not reject it, and did not list it as a planet candidate. Credit for the first detection is Betka's.
+Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. **On 22 December 2026 we put it forward as a planet candidate**, and we still do. As far as we know, we were the first to do so. It is not a confirmed planet: nobody has measured a mass. This AI-assisted analysis has not been peer reviewed.
 
-Our own search recovered the same period, and we followed it up. **On 22 December 2026 we put it forward as a planet candidate**, and we still do. We know of no earlier report that does. It is not a confirmed planet: nobody has measured a mass. This AI-assisted analysis has not been peer reviewed.
+**Who saw what.** Our own search of the Kepler data found this signal on 21 December 2026. We then compared it with earlier work and saw that [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey) had already logged it, at 4.574934 days. It is one of 99,505 signals in the survey's automatic table, public since November 2026 ([signal table](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/f9fb924e0572e49466d40490447eb6adcb30670a/results/kbonus-20261010/compact-signals.csv.gz)). The automated checks left it unresolved ("held") because the evidence for which star it came from was incomplete. The survey did not reject it, and did not list it as a planet candidate. Credit for the first detection is Betka's.
 
 [Zenodo archive, first version of 22 December 2026 · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036) · [Newest version](https://doi.org/10.5281/zenodo.25512035) · [Read it on eigenorbit.ai](https://eigenorbit.ai/research/kic-4649469/)
 
@@ -67,7 +67,7 @@ Kaphle, A., & EigenOrbit LLC (2026). *KIC 4649469: A transiting planet candidate
 
 The address https://doi.org/10.5281/zenodo.25512035 always leads to the newest version.
 
-The signal was first seen by Adam Betka, so please also cite:
+Adam Betka's survey logged the signal before we did, so please also cite:
 
 Betka, A. 2026, *Finding and statistically validating exoplanets in Kepler Bonus*, https://adambetka.com/finding-and-statistically-validating-exoplanets-in-kepler-bonus/, code: https://github.com/adambetka2/kepler-bonus
 

@@ -6,7 +6,7 @@ This is the research of [EigenOrbit LLC](https://eigenorbit.ai/), an independent
 
 | Result | What it is | Where it stands |
 |---|---|---|
-| [**KIC 4649469**](kic-4649469/README.md) | A dip in a star's light every 4.57 days | Planet candidate, not confirmed. Adam Betka's survey saw the signal first |
+| [**KIC 4649469**](kic-4649469/README.md) | A dip in a star's light every 4.57 days | Planet candidate, not confirmed. As far as we know, we were the first to put it forward. Adam Betka's automated survey had logged the signal earlier |
 | [**KIC 5879104**](kic-5879104/README.md) | Two uneven eclipses, every 39.794 days | Candidate for two stars on a stretched orbit |
 | [**No three in line**](oeis/README.md) | 638 new terms for eight OEIS sequences | Checked by independent programs. Not yet reviewed by the OEIS editors |
 | [**Wormhole crossing time**](wormhole-traversal-time/README.md) | Corrected formulas for a 2026 paper, with a Lean proof | The paper's conclusions do not change |
