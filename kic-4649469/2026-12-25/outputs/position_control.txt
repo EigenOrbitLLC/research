@@ -1,0 +1,2 @@
+hidden at (0, 0) found at [ 0.01 -0.01] +- [0.02 0.02] scatter per quarter [0.13 0.14] n 36
+hidden at (0.2, 0.75) found at [0.23 0.77] +- [0.02 0.02] scatter per quarter [0.12 0.1 ] n 36

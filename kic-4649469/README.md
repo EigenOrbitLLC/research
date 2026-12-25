@@ -2,19 +2,18 @@
 
 Every 4.57489 days, light from KIC 4649469 drops by about 1.07 percent. [Adam Betka's Kepler Bonus Survey](https://github.com/adambetka2/Kepler-Bonus-Survey) saw this signal first, at 4.574934 days. Its automated checks left the signal unresolved ("held") because the evidence for which star it came from was incomplete ([signal table](https://github.com/adambetka2/Kepler-Bonus-Survey/blob/f9fb924e0572e49466d40490447eb6adcb30670a/results/kbonus-20261010/compact-signals.csv.gz)). The survey did not reject it, and did not list it as a planet candidate. Credit for the first detection is Betka's.
 
-Our own search recovered the same period, and we followed it up. **We think it is a good planet candidate, and we are putting it forward as one.** We know of no earlier report that does. It is not a confirmed planet: we have not measured a mass. This AI-assisted analysis has not been peer reviewed.
+Our own search recovered the same period, and we followed it up. **On 22 December 2026 we put it forward as a planet candidate**, and we still do. We know of no earlier report that does. It is not a confirmed planet: nobody has measured a mass. This AI-assisted analysis has not been peer reviewed.
 
-**Update, 24 December 2026.** Adam Betka released [version 3 of the survey](https://github.com/adambetka2/kepler-bonus) on 23 December. In it, the signal passes the transit tests in both kinds of light curve. The survey still does not list it as a candidate. It places the dip about 0.8 arcseconds from the star's position in the Gaia catalog, a little past its limit of three sigma, though no other cataloged star fits better. Our own pixel test found about 0.3 arcseconds, with an uncertainty near 0.5. We have not explained the difference, so where the dip comes from is less certain than this note first said.
+[Zenodo archive, first version of 22 December 2026 · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036) · [Newest version](https://doi.org/10.5281/zenodo.25512035) · [Read it on eigenorbit.ai](https://eigenorbit.ai/research/kic-4649469/)
 
-[Zenodo archive · DOI 10.5281/zenodo.25512036](https://doi.org/10.5281/zenodo.25512036) · [Read it on eigenorbit.ai](https://eigenorbit.ai/research/kic-4649469/)
+## Update, 25 December 2026
 
-## What we added
+We went back to the raw Kepler pixels and the Gaia data.
 
-- **Where the dip comes from.** We tested the Kepler pixels, the step the survey left incomplete. The dip is at this position.
-- **Two stars, not one.** Gaia DR4 splits the source in two, so the true dip is about twice as deep as Kepler shows.
-- **A size.** We fitted the transit shape with the second star's light included.
-
-The survey also checks transit shape and orbit, so our light-curve tests are an independent repeat of that kind of check.
+- **The dip is at this star.** It lies 0.10 ± 0.10 arcseconds from the catalog position. Version 3 of Betka's survey puts it 0.8 arcseconds away, and on 24 December we wrote here that the position was therefore less certain. Our new measurement does not find that offset. In a test with a hidden dip, the method would have seen it.
+- **Correction: the two stars are not equally bright.** We used magnitudes 16.28 and 16.52, which contained light of both stars. Separated, they are 16.51 and 17.58.
+- **Correction: the size.** We gave 1.3 to 1.5 Jupiter radii for a star the size of the Sun. With the right brightness and an estimate of each star's radius, it is 1.12 ± 0.08 Jupiter radii if the brighter star dims, and 1.45 ± 0.06 if the fainter one does.
+- **New: probably too light to be a star.** A small star in this orbit would make the brighter star brighten and fade by about 94 parts per million. We measure 16 ± 20.
 
 ## What we checked
 
@@ -22,36 +21,51 @@ The survey also checks transit shape and orbit, so our light-curve tests are an 
 | --- | --- |
 | Repetition | A drop in all 132 measured transits, across 9 Kepler quarters. Mean depth 1.066 ± 0.006 percent |
 | Alternating depths | Odd 1.061 ± 0.008 percent, even 1.071 ± 0.009 percent. No significant difference |
-| Second eclipse halfway | 0.0009 ± 0.0042 percent. None seen |
-| Kepler pixels | Brightness at the target falls in 246 of 279 transits over 18 quarters. None of 47 shifted timings gave as strong a signal |
-| Position in the pixels | Median offset about 0.3 arcseconds, with an uncertainty near 0.4 by 0.6 arcseconds |
+| Second eclipse halfway | 0.0009 ± 0.0042 percent. A second method gives 0.0044 ± 0.0038. None seen, and none at other phases |
+| Timing | Constant period. The 129 transits that could be timed scatter by about 2.2 minutes |
+| Position | 0.10 ± 0.10 arcseconds from the brighter star, 0.33 from the fainter one, over 17 quarters |
+| Mass, if the brighter star dims | Below 62 Jupiter masses (99.7 percent confidence). A star is excluded at 3.8 sigma |
+| Mass, if the fainter star dims | Below 187 Jupiter masses. A very small star is still possible |
+| Imitations by other stars | [TRICERATOPS](https://doi.org/10.3847/1538-3881/abc6af) gives a false-positive probability of at most 0.00002. It cannot tell a planet from a brown dwarf |
+| Another telescope | A weak dip of 1.2 ± 0.5 percent at the predicted times in Zwicky Transient Facility data, 2018 to 2025 |
 
-## Two stars, not one
+## The two stars
 
-Gaia DR4 separates the source into two stars of similar brightness (G = 16.28 and 16.52), 0.24 arcseconds apart. Kepler blends them. The second star dilutes the transit, so the true drop is about twice what Kepler shows.
+Gaia DR4 separates the source into two stars, 0.23 arcseconds apart. Kepler blends them, so the light of the second star makes the dip look shallower than it is. The stellar masses and radii are estimates from colors. No spectrum has been taken.
 
-| If the transit is on | Radius ratio | Implied stellar density | Object radius for a star the size of the Sun |
-| --- | --- | --- | --- |
-| Gaia DR4 2101092164353499392 | 0.130 | 1.3 times the Sun | about 1.3 Jupiter radii |
-| Gaia DR4 2101092164353499520 | 0.146 | 1.4 times the Sun | about 1.5 Jupiter radii |
+| | Brighter star | Fainter star |
+| --- | --- | --- |
+| Gaia DR4 | 2101092164353499520 | 2101092164353499392 |
+| Magnitude (G), separated | 16.51 | 17.58 |
+| Share of the light | 73 percent | 27 percent |
+| Estimated mass and radius (Sun = 1) | 0.97 and 0.95 | 0.81 and 0.78 |
+| Radius ratio, if this star dims | 0.120 (0.116 to 0.125) | 0.191 (0.186 to 0.199) |
+| Size of the object (Jupiter radii) | 1.12 ± 0.08 | 1.45 ± 0.06 |
 
-These are best-fit values for a circular orbit with assumed limb darkening. We have not calculated full uncertainties. The densities suit Sun-like stars, but we have not measured either star's radius. Kepler's pixels cannot tell us which star is involved.
+The position and the shape of the dip both favor the brighter star, but do not prove it. The two stars are probably a pair, about 430 times as far apart as Earth and the Sun: the chance of an unrelated star this bright so close is about 1 in 6,000, and they move almost together. Their Gaia distances disagree, which is common for stars this close to each other.
 
 ## What it could still be
 
-An object of this size could be a giant planet, a brown dwarf or a very small star. All three can have similar radii. A mass from radial velocities would separate them. Sharp imaging during a transit could show which star dims.
+A giant planet or a brown dwarf. If the fainter star is the one that dims, a very small star is possible too, and so is an unseen third star. A mass from radial velocities would settle it. Sharp imaging during a transit would show which star dims.
 
-The two stars have similar motions but not identical ones, so we do not claim they orbit each other.
+The signal is not among the seven background candidates in [Bienias and Szabó (2025)](https://arxiv.org/abs/2501.09152). We found no entry for this star in the NASA Exoplanet Archive's KOI table, and none for a planet or candidate on its ExoFOP page. If you know an earlier report, please write to hello@eigenorbit.ai.
 
-The signal is not among the seven background candidates in [Bienias and Szabó (2025)](https://arxiv.org/abs/2501.09152). We found no entry for this star in the NASA Exoplanet Archive's KOI table. If you know an earlier report, please write to hello@eigenorbit.ai.
+## See it yourself
+
+The dip is within reach of a small observatory. A long focal length helps, because a star about seven magnitudes brighter sits 20 arcseconds away. The predicted times are good to about three minutes. Middle of the dip in 2027, in UT: 9 June 07:46, 11 July 08:20, 3 August 05:19 and 4 September 05:55 for the southwestern United States; 23 June 01:09, 25 July 01:43 and 17 September 23:19 for the Canary Islands; 16 August 22:43 and 10 October 20:19 for central Europe.
 
 ## Reproduce
 
-Data: the [Kepler Bonus light curve](https://archive.stsci.edu/hlsp/kbonus-bkg) for KIC 4649469 and the long-cadence target pixel files of its parent target, KIC 4649476. The scripts need NumPy and Astropy. [`transits.csv`](transits.csv) lists the depth of each of the 132 transits. `light_curve.py DATA_DIR transits.csv` measures them, `pixels.py TPF_DIR 464` tests the pixels, and `size.py DATA_DIR` fits the shape. Save the light curve as `004649469.fits` and Betka's table as `betka.gz` in DATA_DIR.
+Data: the [Kepler Bonus light curve](https://archive.stsci.edu/hlsp/kbonus-bkg) for KIC 4649469 and the long-cadence target pixel files of its parent target, KIC 4649476. [`transits.csv`](transits.csv) lists the depth of each of the 132 transits.
+
+- **First version, 22 December.** `light_curve.py DATA_DIR transits.csv` measures the transits, `pixels.py TPF_DIR 464` tests the pixels, and `size.py DATA_DIR` fits the shape. `size.py` holds the old magnitudes and is kept for the record. They need NumPy and Astropy. Save the light curve as `004649469.fits` and Betka's table as `betka.gz` in DATA_DIR.
+- **This update.** The scripts, their printed results and two tables are in [`2026-12-25`](2026-12-25/README.md).
 
 ## How to cite
 
-Kaphle, A., & EigenOrbit LLC (2026). *KIC 4649469: A transiting planet candidate with a 4.575-day period*. Zenodo. https://doi.org/10.5281/zenodo.25512036
+Kaphle, A., & EigenOrbit LLC (2026). *KIC 4649469: A transiting planet candidate with a 4.575-day period*. Zenodo, 22 December 2026. https://doi.org/10.5281/zenodo.25512036
+
+The address https://doi.org/10.5281/zenodo.25512035 always leads to the newest version.
 
 The signal was first seen by Adam Betka, so please also cite:
 

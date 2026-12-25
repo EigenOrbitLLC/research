@@ -1,0 +1,24 @@
+glare 0.1 seed 2 position limit 1: FPP -1.11e-15 NFPP 2.84e-19
+ ID scenario       R_p  M_EB  R_EB  prob
+  1      PTP 12.467761   0.0   0.0   1.0
+glare 0.1 seed 4 position limit 0: FPP 2e-05 NFPP 2e-05
+ ID scenario       R_p  M_EB  R_EB     prob
+  1      PTP 12.506389   0.0   0.0 0.998434
+  1      DTP 13.008964   0.0   0.0 0.001546
+  2      NTP 16.006082   0.0   0.0 0.000020
+glare 0.1 seed 5 position limit 1: FPP 1.23e-12 NFPP 1.14e-14
+ ID scenario       R_p  M_EB  R_EB     prob
+  1      PTP 12.548154   0.0   0.0 0.992358
+  1      DTP 12.598399   0.0   0.0 0.007642
+glare 0.21 seed 3 position limit 1: FPP -6.66e-15 NFPP 3.53e-20
+ ID scenario       R_p  M_EB  R_EB  prob
+  1       TP 12.686022   0.0   0.0   1.0
+glare 0.21 seed 6 position limit 0: FPP 1.55e-15 NFPP 1.78e-67
+ ID scenario       R_p  M_EB  R_EB     prob
+  1      PTP 16.248845   0.0   0.0 0.990544
+  1      DTP 14.335616   0.0   0.0 0.009456
+glare 0.0 seed 1 position limit 1: FPP 2.89e-14 NFPP 2.21e-14
+ ID scenario       R_p  M_EB  R_EB     prob
+  1       TP 12.005557   0.0   0.0 0.490096
+  1      PTP 15.633299   0.0   0.0 0.484299
+  1      DTP 12.552995   0.0   0.0 0.025605

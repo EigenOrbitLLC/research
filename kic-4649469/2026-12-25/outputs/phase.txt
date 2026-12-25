@@ -1,0 +1,15 @@
+FLUX points 26353 noise/pt ppm 748 
+  sinP(beaming) cosP(reflection) sin2 cos2(tides) ppm: [ 15.6 -14.3  10.8  -1.2] 
+  formal [6.8 7.  6.7 7. ] real scatter at other periods [19.7 20.6 11.4 11. ] 
+  sigma [ 0.79 -0.69  0.95 -0.11]
+  injected 100/-50 recovered [100.  -0.  -0. -50.]
+PSF_FLAT_FLUX points 26679 noise/pt ppm 641 
+  sinP(beaming) cosP(reflection) sin2 cos2(tides) ppm: [ 2.6 15.3  6.8 -7.8] 
+  formal [6.  6.2 5.9 6.2] real scatter at other periods [3.2 3.1 8.1 8.1] 
+  sigma [ 0.83  4.91  0.84 -0.95]
+  injected 100/-50 recovered [100.  -0.  -0. -50.]
+SAP_FLUX points 26328 noise/pt ppm 797 
+  sinP(beaming) cosP(reflection) sin2 cos2(tides) ppm: [11.2  6.2  6.1  2.4] 
+  formal [7.2 7.5 7.1 7.5] real scatter at other periods [14.5 14.3 11.4 10.9] 
+  sigma [0.77 0.44 0.54 0.22]
+  injected 100/-50 recovered [100.   0.  -0. -50.]

@@ -1,0 +1,6 @@
+{'zg': 676, 'zr': 1174} years 2018.2 2025.8 clean 1845
+timing error in 2026 min 3.1
+zg points 664 scatter mag 0.0265 in dip 13 depth % 1.05 +- 0.74 | other phases: scatter % 0.89 as deep 2 / 46
+zr points 1162 scatter mag 0.0175 in dip 14 depth % 1.19 +- 0.47 | other phases: scatter % 0.53 as deep 2 / 46
+zi too few
+all filters depth % 1.16 +- 0.45

@@ -1,0 +1,13 @@
+FLUX trend>8 d                     beaming   23.9 +- 21.2   tides(cos2)   -1.6 +- 11.4   reflection  -15.6 +- 21.6   sin2    2.7
+FLUX trend>10 d                    beaming   16.9 +- 21.3   tides(cos2)    2.4 +- 11.6   reflection  -12.8 +- 21.7   sin2    5.1
+FLUX trend>12 d                    beaming   15.6 +- 20.3   tides(cos2)   -1.2 +- 11.4   reflection  -14.3 +- 20.6   sin2   10.8
+FLUX trend>16 d                    beaming    4.9 +- 23.1   tides(cos2)   -2.9 +- 11.2   reflection    2.1 +- 23.1   sin2    9.3
+FLUX trend>24 d                    beaming   -3.5 +- 27.1   tides(cos2)    2.7 +- 13.1   reflection    7.9 +- 27.1   sin2    5.9
+SAP_FLUX trend>8 d                 beaming    9.6 +- 16.2   tides(cos2)   -1.2 +- 11.8   reflection    7.8 +- 16.2   sin2    6.1
+SAP_FLUX trend>10 d                beaming   13.3 +- 15.5   tides(cos2)    0.2 +- 11.1   reflection    4.8 +- 15.4   sin2    5.8
+SAP_FLUX trend>12 d                beaming   11.2 +- 15.1   tides(cos2)    2.4 +- 10.8   reflection    6.2 +- 15.0   sin2    6.1
+SAP_FLUX trend>16 d                beaming    8.5 +- 16.3   tides(cos2)    5.4 +- 11.8   reflection    7.5 +- 16.1   sin2    6.7
+SAP_FLUX trend>24 d                beaming    6.9 +- 18.1   tides(cos2)    5.7 +- 12.7   reflection    8.4 +- 18.0   sin2    7.2
+first half                         beaming   39.0 +- 24.2   tides(cos2)   -5.8 +- 15.9   reflection  -22.9 +- 25.4   sin2   12.9
+second half                        beaming   -8.7 +- 33.3   tides(cos2)    3.4 +- 15.5   reflection   -5.7 +- 33.5   sin2    9.2
+raw injection 90/-50: recovered 86.7 +- 0.9 | -49.1 +- 0.8

@@ -1,0 +1,12 @@
+transits timed 129 median error min 2.09
+deg 1 chi2 177.7 dof 127 coeffs [-0.0012052  -0.19196133] +- [0.00222981 0.17954181]
+deg 2 chi2 176.7 dof 126 coeffs [ 2.91262632e-05 -1.60242207e-03 -3.81255572e-01] +- [2.86153262e-05 2.26370104e-03 2.58498447e-01]
+scatter of timings, min 2.16 period now 4.574893187206893
+strongest timing wave: chi2 gain 16.5 amplitude min 1.06
+depth, camera position 0 quarters [8, 12] 1.113 +- 0.01
+depth, camera position 1 quarters [5, 9, 17] 1.065 +- 0.009
+depth, camera position 2 quarters [2, 14] 1.119 +- 0.01
+depth, camera position 3 quarters [3, 7] 1.165 +- 0.01
+all depth 1.1112 +- 0.006
+FLUX second dip at half phase 44.0 +- 38.0 ppm; deepest elsewhere at 0.34 89.0 +- 34.0 scatter over phases 41.9 n 134
+SAP_FLUX second dip at half phase 17.0 +- 44.0 ppm; deepest elsewhere at 0.06 109.0 +- 46.0 scatter over phases 41.7 n 134

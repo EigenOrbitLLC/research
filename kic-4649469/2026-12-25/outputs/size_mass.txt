@@ -1,0 +1,18 @@
+main share 0.728 b 0.45 a/R 12.23 k 0.1146 chi2 91 of 80 bins
+main share 0.602 b 0.28 a/R 13.17 k 0.1239 chi2 91 of 80 bins
+second share 0.272 b 0.09 a/R 13.49 k 0.1811 chi2 110 of 80 bins
+second share 0.225 b 0.04 a/R 13.54 k 0.1993 chi2 120 of 80 bins
+main | radius ratio 0.12 (0.116 to 0.125) | b 0.27 (0.145 to 0.515) a/R 13.2 (11.9 to 13.5) density from the dip (Sun=1) 1.48 (1.08 to 1.57) from the star itself 1.12 (0.936 to 1.34) | object radius R_Jup 1.12 (1.04 to 1.2)
+   orbit au 0.0534 (0.053 to 0.0538) temperature K 1.14e+03 (1.1e+03 to 1.2e+03)
+   a companion of 1 M_Jup: beaming 1.0 tides 0.5 ppm
+   a companion of 80 M_Jup: beaming 72.9 tides 35.8 ppm
+   a companion of 105 M_Jup: beaming 94.2 tides 46.0 ppm
+   a companion of 130 M_Jup: beaming 115.0 tides 55.7 ppm
+   mass limit M_Jup 95% 41.0 99.73% 62.0 | 80 M_Jup is 3.8 sigma worse than the best mass 10.0
+second | radius ratio 0.191 (0.186 to 0.199) | b 0.0596 (0.0039 to 0.139) a/R 13.5 (13.4 to 13.6) density from the dip (Sun=1) 1.59 (1.54 to 1.62) from the star itself 1.74 (1.7 to 1.78) | object radius R_Jup 1.45 (1.39 to 1.51)
+   orbit au 0.0502 (0.0499 to 0.051) temperature K 950 (926 to 978)
+   a companion of 1 M_Jup: beaming 0.4 tides 0.1 ppm
+   a companion of 80 M_Jup: beaming 30.5 tides 10.0 ppm
+   a companion of 105 M_Jup: beaming 39.3 tides 12.8 ppm
+   a companion of 130 M_Jup: beaming 47.9 tides 15.5 ppm
+   mass limit M_Jup 95% 123.0 99.73% 187.0 | 80 M_Jup is 1.0 sigma worse than the best mass 31.0

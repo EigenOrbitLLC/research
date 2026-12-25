@@ -1,0 +1,6 @@
+pm difference mas/yr 0.323 +- 0.039 speed km/s 2.81 separation au 432 escape speed at that projected distance 2.7
+['Mact', 'logg', 'logTe', '[M/H]', 'TESS', 'J', 'H', 'Ks'] 5348
+timing error min 3.2 epochs 1366
+McDonald, Texas ['2027-06-09 07:46', '2027-07-11 08:20', '2027-08-03 05:19', '2027-09-04 05:55']
+Teide, Canary Islands ['2027-06-23 01:09', '2027-07-25 01:43', '2027-09-17 23:19']
+central Europe ['2027-08-16 22:43', '2027-10-10 20:19']

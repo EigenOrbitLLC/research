@@ -1,0 +1,3 @@
+table 37 ['#SpT', 'Teff', 'logT', 'BCv']
+colours only chi2 1.3 | main star mass 0.971 (0.95 to 1) radius 0.964 (0.899 to 1.03) Teff 5.61e+03 (5.55e+03 to 5.77e+03) | second mass 0.81 (0.793 to 0.856) radius 0.776 (0.764 to 0.795) Teff 5.03e+03 (4.91e+03 to 5.16e+03) | distance pc 1.86e+03 (1.72e+03 to 2.03e+03) separation au 437 (403 to 478)
+colours + Gaia distance chi2 1.4 | main star mass 0.968 (0.949 to 0.995) radius 0.951 (0.896 to 1.02) Teff 5.6e+03 (5.54e+03 to 5.75e+03) | second mass 0.808 (0.792 to 0.847) radius 0.774 (0.763 to 0.792) Teff 5.02e+03 (4.91e+03 to 5.15e+03) | distance pc 1.84e+03 (1.71e+03 to 1.99e+03) separation au 431 (401 to 467)

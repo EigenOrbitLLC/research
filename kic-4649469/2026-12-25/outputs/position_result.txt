@@ -1,0 +1,10 @@
+aligned quarters 17 offset from star B  E,N: median [0.114 0.127] mean [0.084 0.02 ] +- [0.055 0.062] | four camera positions [[-0.1, 0.2], [0.17, 0.24], [0.32, -0.16], [-0.02, -0.16]] mean [0.091 0.031] +- [0.095 0.11 ]
+   largest single quarter 0.73 within 0.5": 15 / 17
+   distance to star B (Gaia DR3 position) 0.1 arcsec; in errors [1.  0.3]
+   distance to star A 0.33 arcsec; in errors [3.  1.6]
+   distance to Betka v3 position 0.72 arcsec; in errors [-1.2 -6.5]
+wcs quarters 17 offset from star B  E,N: median [0.01  0.121] mean [-0.039  0.047] +- [0.045 0.051] | four camera positions [[0.08, 0.18], [-0.06, 0.16], [0.02, 0.08], [-0.16, -0.17]] mean [-0.031  0.061] +- [0.053 0.08 ]
+   largest single quarter 0.5 within 0.5": 16 / 17
+   distance to star B (Gaia DR3 position) 0.07 arcsec; in errors [-0.6  0.8]
+   distance to star A 0.26 arcsec; in errors [3.  2.5]
+   distance to Betka v3 position 0.72 arcsec; in errors [-4.4 -8.5]
