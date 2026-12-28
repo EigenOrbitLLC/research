@@ -1,3 +1,8 @@
+# For new agent-assisted work by EigenOrbit LLC, use the company identity
+# EigenOrbit LLC <hello@eigenorbit.ai> for both author and committer.
+# Credit tools in an Assisted-by trailer. Keep individual and upstream
+# authors, coauthors and license notices intact.
+#
 # Company publishing identities for this repository.
 # Git retains the original commit records and tool credits.
 EigenOrbit LLC <hello@eigenorbit.ai> EigenOrbit LLC <362253174+EigenOrbitLLC@users.noreply.github.com>
