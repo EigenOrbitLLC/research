@@ -16,6 +16,7 @@ repository-code: "https://github.com/EigenOrbitLLC/research"
 license:
   - MIT
   - CC-BY-SA-4.0
+  - CC-BY-4.0
 keywords:
   - Kepler
   - exoplanet candidate
@@ -24,6 +25,20 @@ keywords:
   - no-three-in-line
   - Lean
 references:
+  - type: report
+    title: "Photometric follow-up of three eclipsing-binary candidates in Kepler data"
+    authors:
+      - family-names: Kaphle
+        given-names: Aaron
+        affiliation: "EigenOrbit LLC"
+      - name: "EigenOrbit LLC"
+    year: 2026
+    date-released: 2026-12-28
+    version: "1.0.0"
+    doi: 10.5281/zenodo.25705750
+    url: "https://zenodo.org/records/25705750"
+    publisher:
+      name: Zenodo
   - type: data
     title: "KIC 4649469: A transiting planet candidate with a 4.575-day period"
     authors:

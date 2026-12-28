@@ -6,6 +6,7 @@ This is the research of [EigenOrbit LLC](https://eigenorbit.ai/), an independent
 
 | Result | What it is | Where it stands |
 |---|---|---|
+| [**Three Kepler eclipsing-binary candidates**](kepler-three-candidates/README.md) | KIC 11191453, KIC 11862160 and KIC 9016742 | Follow-up of earlier signals. All three remain candidates. [Zenodo](https://zenodo.org/records/25705750) |
 | [**KIC 4649469**](kic-4649469/README.md) | A dip in a star's light every 4.57 days | Planet candidate, not confirmed. We studied this one star down to the raw pixels, and as far as we know we were the first to put it forward. Adam Betka's automated survey had logged the signal earlier and put it on hold |
 | [**KIC 5879104**](kic-5879104/README.md) | Two uneven eclipses, every 39.794 days | Candidate for two stars on a stretched orbit |
 | [**No three in line**](oeis/README.md) | 638 new terms for eight OEIS sequences | Checked by independent programs. Not yet reviewed by the OEIS editors |
@@ -18,6 +19,7 @@ The work is AI-assisted, and none of it has been peer reviewed.
 
 The researcher behind this work is **Aaron Kaphle**, EigenOrbit LLC. Please cite the result you use:
 
+- **Three Kepler candidates:** Kaphle, A., & EigenOrbit LLC (2026). *Photometric follow-up of three eclipsing-binary candidates in Kepler data*. Version 1.0.0. Zenodo. [DOI 10.5281/zenodo.25705750](https://doi.org/10.5281/zenodo.25705750)
 - **KIC 4649469:** Kaphle, A., & EigenOrbit LLC (2026). *KIC 4649469: A transiting planet candidate with a 4.575-day period*. Zenodo. https://doi.org/10.5281/zenodo.25512036
 - **KIC 5879104:** Kaphle, A., & EigenOrbit LLC (2026). *KIC 5879104: An eccentric eclipsing-binary candidate with a 39.794-day period*. Zenodo. https://doi.org/10.5281/zenodo.25443579
 - **No three in line:** Kaphle, A., & EigenOrbit LLC (2026). *638 new terms for eight no-three-in-line sequences in the OEIS*. EigenOrbit Research. https://github.com/EigenOrbitLLC/research/blob/main/oeis/README.md
@@ -27,9 +29,18 @@ The researcher behind this work is **Aaron Kaphle**, EigenOrbit LLC. Please cite
 "Cite this repository", in the column beside this page, gives the last one in APA and BibTeX. For KIC 4649469, please also cite Adam Betka's survey. [The note says how](kic-4649469/README.md#how-to-cite).
 
 <details>
-<summary>BibTeX for the two star notes</summary>
+<summary>BibTeX for the three Kepler research notes</summary>
 
 ```bibtex
+@misc{kaphle2026keplerthree,
+  author    = {Kaphle, Aaron and {EigenOrbit LLC}},
+  title     = {Photometric follow-up of three eclipsing-binary candidates in Kepler data},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25705750}
+}
+
 @misc{kaphle2026kic4649469,
   author    = {Kaphle, Aaron and {EigenOrbit LLC}},
   title     = {KIC 4649469: A transiting planet candidate with a 4.575-day period},
@@ -63,6 +74,7 @@ ATLAS flagged possible variability, and [Adam Betka's survey](https://github.com
 
 | Result | Command, from the top folder | Needs |
 |---|---|---|
+| Three Kepler candidates | `python kepler-three-candidates/check_results.py` | Python, NumPy |
 | KIC 5879104 | `python kic-5879104/reproduce.py` | Python, NumPy |
 | No three in line | `python evidence/verify_all.py` (about a minute) | Python |
 | Wormhole crossing time | `python wormhole-traversal-time/check_traversal_time.py` | Python |
@@ -76,6 +88,6 @@ More than one company uses the name. This is EigenOrbit LLC, the games and softw
 
 ## License and contact
 
-Code is MIT-licensed (see [`LICENSE`](LICENSE)). Our text and data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the OEIS data they extend. Observations from other teams keep their own terms. The [KIC 5879104](kic-5879104/README.md#sources-and-acknowledgments) and [KIC 4649469](kic-4649469/README.md#sources-and-acknowledgments) notes list the credits.
+Code is MIT-licensed (see [`LICENSE`](LICENSE)). The [three-candidate note and tables](kepler-three-candidates/LICENSE.txt) use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Our other text and data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the OEIS data they extend. Observations from other teams keep their own terms. The [KIC 5879104](kic-5879104/README.md#sources-and-acknowledgments) and [KIC 4649469](kic-4649469/README.md#sources-and-acknowledgments) notes list the credits.
 
 If you find a mistake or know of earlier work, please write to hello@eigenorbit.ai.
