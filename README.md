@@ -15,16 +15,22 @@ This is the research of [EigenOrbit LLC](https://eigenorbit.ai/), an independent
 
 The work is AI-assisted, and none of it has been peer reviewed.
 
+[Read the three-candidate study](https://eigenorbit.ai/research/kepler-three-candidates/) · [Watch the film](https://eigenorbit.ai/research/kepler-three-candidates/watch/) · [Download the archived tables](https://doi.org/10.5281/zenodo.25705750)
+
 ## How to cite
 
 The researcher behind this work is **Aaron Kaphle**, EigenOrbit LLC. Please cite the result you use:
 
 - **Three Kepler candidates:** Kaphle, A., & EigenOrbit LLC (2026). *Photometric follow-up of three eclipsing-binary candidates in Kepler data*. Version 1.0.0. Zenodo. [DOI 10.5281/zenodo.25705750](https://doi.org/10.5281/zenodo.25705750)
 - **KIC 4649469:** Kaphle, A., & EigenOrbit LLC (2026). *KIC 4649469: A transiting planet candidate with a 4.575-day period*. Zenodo. https://doi.org/10.5281/zenodo.25512036
+  - [25 December 2026 update, version 1.1.0](https://doi.org/10.5281/zenodo.25622458). The dip is consistent with the catalog position. Two stars contribute light there and the object’s mass remains unmeasured.
 - **KIC 5879104:** Kaphle, A., & EigenOrbit LLC (2026). *KIC 5879104: An eccentric eclipsing-binary candidate with a 39.794-day period*. Zenodo. https://doi.org/10.5281/zenodo.25443579
 - **No three in line:** Kaphle, A., & EigenOrbit LLC (2026). *638 new terms for eight no-three-in-line sequences in the OEIS*. EigenOrbit Research. https://github.com/EigenOrbitLLC/research/blob/main/oeis/README.md
 - **Wormhole crossing time:** Kaphle, A., & EigenOrbit LLC (2026). *A note on the traversal-time formulas in Mehulić–Prokopec, Phys. Rev. D 114, 105012 (2026)*. EigenOrbit Research. https://github.com/EigenOrbitLLC/research/blob/main/wormhole-traversal-time/README.md
+- **KIC 6432385** · Kaphle, A., & EigenOrbit LLC (2026). [*KIC 6432385: an inconclusive follow-up*](https://github.com/EigenOrbitLLC/research/blob/main/kic-6432385/README.md). EigenOrbit Research.
 - **Everything else:** Kaphle, A., & EigenOrbit LLC (2026). *EigenOrbit Research: data and code*. GitHub. https://github.com/EigenOrbitLLC/research
+
+[Research citations and software archives](https://eigenorbitllc.github.io/#cite) also list [Juneli](https://eigenorbit.ai/software/nepali-voice/), our open Nepali text-to-speech model. Its code is in a [separate repository](https://github.com/EigenOrbitLLC/nepali-voice).
 
 "Cite this repository", in the column beside this page, gives the last one in APA and BibTeX. For KIC 4649469, please also cite Adam Betka's survey. [The note says how](kic-4649469/README.md#how-to-cite).
 
